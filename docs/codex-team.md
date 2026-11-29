@@ -1,6 +1,6 @@
 # Equipo VICE RADAR para Codex
 
-28 perfiles nativos del proyecto, no 28 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
+72 perfiles nativos del proyecto, no 72 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
 
 | Perfil | Especialidad |
 |---|---|
@@ -40,3 +40,68 @@
 ## Validación de instalación
 
 En un checkout actualizado, abre una sesión nueva de Codex y pide que delegue una auditoría de solo lectura a fact_checker y quality_gate (o a los seis del primer encargo). Comprueba nombres de hilos, resultados y ausencia de modificaciones. Si el cliente no carga perfiles personalizados, usa instrucciones de AGENTS.md en Work o actualiza el cliente local. No confundir configuración instalada con agentes ejecutados o publicación automática.
+
+## Ampliación cinematográfica — 44 perfiles nuevos
+
+### Imagen, gameplay y cinematografía
+
+| Perfil | Especialidad |
+|---|---|
+| shot_designer | Diseño de planos cinematográficos |
+| image_prompt_specialist | Prompts de imágenes generativas |
+| image_model_benchmark | Comparativa de modelos de imagen |
+| image_composition | Composición y encuadre vertical |
+| lighting_specialist | Iluminación cinematográfica |
+| color_grading | Color y continuidad cromática |
+| visual_consistency | Continuidad de personajes, coches y localizaciones |
+| image_retouch | Corrección de defectos e inpainting |
+| upscale_detail | Superresolución y nitidez |
+| visual_semantics | Correspondencia frase-imagen |
+| gameplay_librarian | Biblioteca de gameplay y trazabilidad |
+| gameplay_capture | Captura propia y cámara de gameplay |
+| gameplay_editor | Selección y montaje de gameplay |
+| trailer_analyst | Análisis de material oficial y tráileres |
+| motion_prompt | Prompts de imagen a vídeo |
+| temporal_consistency | Estabilidad de vídeo generativo |
+| motion_graphics | Motion graphics y gráficos de noticias |
+| visual_qa | Inspección visual independiente |
+
+### Voz y sonido
+
+| Perfil | Especialidad |
+|---|---|
+| tts_model_benchmark | Comparativa de motores neuronales TTS |
+| voice_casting | Selección de voz editorial |
+| prosody_director | Dirección interpretativa de voz |
+| spanish_pronunciation | Pronunciación española de gaming |
+| voice_continuity | Consistencia de la voz entre escenas |
+| speech_cleanup | Limpieza de voz y restauración |
+| music_supervisor | Música original y autorizada |
+| foley_designer | Efectos sonoros y foley |
+| audio_ducking | Ducking y mezcla multicanal |
+| audio_mastering | Masterización para móvil |
+| audio_sync | Sincronización voz, imagen y subtítulos |
+| audio_qa | Control sonoro independiente |
+
+### Edición, crecimiento e infraestructura
+
+| Perfil | Especialidad |
+|---|---|
+| hook_lab | Laboratorio de ganchos |
+| story_architect | Estructura y resolución narrativa |
+| pace_editor | Edición de ritmo y cortes |
+| caption_timing | Subtítulos por palabra y frase |
+| thumbnail_lab | Portadas y primer fotograma |
+| mobile_review | Revisión en pantalla móvil |
+| asset_registry | Registro y deduplicación de activos |
+| gpu_inference | Optimización GPU y VRAM |
+| model_supply_chain | Seguridad y licencias de modelos |
+| render_regression | Pruebas de regresión multimedia |
+| pipeline_observability | Telemetría y fallos de producción |
+| distribution_experiments | Experimentos de distribución |
+| audience_insights | Audiencia y comentarios |
+| editorial_originality | Originalidad y contenido reutilizado |
+
+## Prompt maestro de producción
+
+[Production Master Prompt / Cinematic v6](production-master-prompt.md). Se aplica a pilotos y nuevos episodios con evidencia verificable. Los perfiles no son procesos permanentes ni una automatización de publicación.
