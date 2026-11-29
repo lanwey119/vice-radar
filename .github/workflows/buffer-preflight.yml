@@ -1,0 +1,26 @@
+name: Buffer integration preflight
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/buffer-preflight.yml'
+      - 'scripts/buffer_publish.py'
+      - 'scripts/host_final_video.sh'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate scripts
+        run: |
+          bash -n scripts/host_final_video.sh
+          python -m py_compile scripts/buffer_publish.py
+      - name: Verify both Buffer channels without publishing
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: |
+          for target in youtube tiktok; do TARGET="$target" DRY_RUN=true python scripts/buffer_publish.py; done
