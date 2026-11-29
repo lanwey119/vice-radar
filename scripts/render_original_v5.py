@@ -33,7 +33,7 @@ for ep in queue:
         for attempt in range(3):
             seed=20261126+i+attempt*1009
             safe_prompt=prompt if attempt==0 else "Family friendly technology editorial still life, objects only, no people, "+prompt
-            result=pipe(safe_prompt+", cinematic editorial illustration, neon magenta and cyan, vertical composition, no text, no logos",negative_prompt="text, watermark, logo, blurry, screenshot, gameplay interface, nudity, sexual content, violence, people",width=384,height=640,num_inference_steps=12,guidance_scale=7,generator=torch.Generator(device=device).manual_seed(seed))
+            result=pipe(safe_prompt+", realistic cinematic editorial illustration, restrained magenta and cyan accent lighting, recognizable objects, vertical composition, no text, no logos",negative_prompt="text, watermark, logo, blurry, screenshot, gameplay interface, nudity, sexual content, violence, people",width=384,height=640,num_inference_steps=20,guidance_scale=7.5,generator=torch.Generator(device=device).manual_seed(seed))
             if result.nsfw_content_detected is not None and not any(result.nsfw_content_detected):
                 break
             print(f"Scene {i}: rejected image discarded, attempt {attempt+1}",flush=True)
@@ -54,9 +54,18 @@ for ep in queue:
         audio=np.concatenate([a for _,_,a in voice(spoken,voice="em_alex") if a is not None])
         wav=folder/f"{i}.wav"; sf.write(wav,audio,24000); duration=len(audio)/24000
         shot=folder/f"{i}.mp4"
-        ff("-loop","1","-i",frame,"-i",wav,"-vf","scale=1200:2134,zoompan=z='min(1.05,1+on*0.0004)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,setsar=1","-af","loudnorm=I=-14:TP=-1.5:LRA=7","-t",duration,"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-ar","48000","-ac","2",shot)
+        ff("-loop","1","-i",frame,"-i",wav,"-vf","scale=1200:2134,zoompan=z='min(1.05,1+on*0.0004)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,setsar=1","-af","loudnorm=I=-14:TP=-1.5:LRA=7","-t",duration,"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-ar","48000","-ac","2","-b:a","256k",shot)
         shots.append(shot.resolve()); manifest.append({"spoken":spoken,"prompt":prompt,"seed":seed,"duration":duration,"image":raw.name})
     listing=folder/"concat.txt"; listing.write_text("".join("file '"+str(s)+"'\n" for s in shots))
-    dest=out/(ep["id"]+".mp4"); ff("-f","concat","-safe","0","-i",listing,"-c","copy","-movflags","+faststart",dest)
+    dest=out/(ep["id"]+".mp4")
+    joined=folder/"joined.mp4"
+    ff("-f","concat","-safe","0","-i",listing,"-c","copy",joined)
+    duration=float(sp.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","default=nw=1:nk=1",str(joined)]))
+    sr=48000; t=np.arange(int(sr*duration))/sr
+    music=sum(.006*np.sin(2*np.pi*f*t)*(.75+.25*np.sin(2*np.pi*.6*t+j)) for j,f in enumerate([55,82.41,110,164.81]))
+    music*=np.minimum(1,t/.5)*np.minimum(1,np.maximum(0,(duration-t)/.7))
+    bed=folder/"original-bed.wav"; sf.write(bed,music,sr)
+    ff("-i",joined,"-i",bed,"-filter_complex","[0:a]asplit=2[v][side];[1:a][side]sidechaincompress=threshold=0.015:ratio=4[bed];[v][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.8:LRA=7[a]","-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-ar","48000","-ac","2","-b:a","256k","-movflags","+faststart",dest)
+    if not 25<=duration<=45: raise ValueError("Duration outside editorial target")
     sp.run(["ffmpeg","-v","error","-i",str(dest),"-f","null","-"],check=True)
     (out/(ep["id"]+".json")).write_text(json.dumps({"model":model,"scenes":manifest,"status":"review","source":ep["source"]},ensure_ascii=False,indent=2))
