@@ -58,3 +58,7 @@ Complementan los 72 perfiles anteriores (100 configuraciones en total). No son p
 
 ## Operación
 08:00 Europe/Madrid: tarea principal coordina ambas marcas. 10:00: tarea VICE RADAR de ingeniería resuelve bloqueos, no crea lote independiente. Conservar cuentas y límites, presupuesto adicional cero. Informe diario con evidencias, hipótesis, aplicación real, publicaciones y bloqueos; informe semanal por marca. No prometer fecha de monetización.
+
+
+## Distribución unificada (prioritaria)
+Regla prioritaria de distribución: AUTO MIND y VICE RADAR son series editoriales del mismo canal YouTube @viceradarnewsrck (UC4bTpLm_9olPb3C3B4wqgSQ) y cuenta TikTok @viceradar.news (Metricool 8360408). No exigir cuenta independiente para AUTO MIND. Mantener renderizadores, metadatos y análisis por serie, pero medir elegibilidad y suscriptores a nivel de cuenta. Verificar identidad, permisos, cuotas, QA y deduplicación; no publicar archivos REVIEW. No renombrar ni crear cuentas. Esta regla prevalece sobre instrucciones anteriores de separar destinos.

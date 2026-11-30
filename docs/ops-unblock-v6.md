@@ -26,3 +26,7 @@
 - AUTO MIND: motor y cuenta propios verificados; nunca usar destinos VICE RADAR.
 
 Presupuesto cero, no ejecutar todos los perfiles rutinariamente. La tarea principal coordina ambas marcas; la técnica de las 10:00 solo recupera y corrige episodios asignados. Reportar cada bloqueo concreto y no declarar el ciclo cerrado si falta evidencia.
+
+
+## Distribución unificada (prioritaria)
+Regla prioritaria de distribución: AUTO MIND y VICE RADAR son series editoriales del mismo canal YouTube @viceradarnewsrck (UC4bTpLm_9olPb3C3B4wqgSQ) y cuenta TikTok @viceradar.news (Metricool 8360408). No exigir cuenta independiente para AUTO MIND. Mantener renderizadores, metadatos y análisis por serie, pero medir elegibilidad y suscriptores a nivel de cuenta. Verificar identidad, permisos, cuotas, QA y deduplicación; no publicar archivos REVIEW. No renombrar ni crear cuentas. Esta regla prevalece sobre instrucciones anteriores de separar destinos.
