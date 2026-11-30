@@ -1,10 +1,10 @@
 # VICE RADAR — equipo Codex
 
 ## Misión
-Hasta tres vídeos originales diarios, en español, para YouTube Shorts y TikTok; noticias verificadas sobre GTA VI, visuales relacionados, voz natural, derechos comprobados y coste mínimo. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 82 especialistas están en .codex/agents/.
+Objetivo global: seis vídeos originales diarios (cuatro AUTO MIND y dos VICE RADAR), en español, para las cuentas existentes de YouTube Shorts y TikTok; este repositorio se centra en dos noticias recientes verificadas sobre GTA VI, visuales relacionados, voz natural, derechos comprobados y coste mínimo. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 92 especialistas están en .codex/agents/.
 
 ## Coordinación
-Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 82 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
+Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 92 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
 
 ## Secuencia de producción
 1. Investigación: director_editorial, rockstar_intelligence, pc_performance, trend_research; fact_checker verifica el brief.
@@ -33,3 +33,6 @@ Para cualquier encargo de imágenes, voz, gameplay, edición o crecimiento, lee 
 
 ## Departamento de calidad de voz (10 especialistas adicionales)
 Para cada encargo de mejora de voz de VICE RADAR o AUTO MIND, aplica [el protocolo de calidad de voz](docs/voice-quality-protocol.md). Delega diagnóstico, corrección y auditoría independiente en tandas de máximo seis, con propietarios únicos por archivo. No afirmes que los agentes o el ciclo automático funcionan sin pruebas. No publiques sin PASS de voz y mezcla final, además de los controles existentes.
+
+## Locución viva y actualidad GTA VI
+Aplica [locución energética y noticias de última hora](docs/voice-energy-breaking-news.md), junto al protocolo de voz. No hagas vídeos de análisis de tráileres ni los uses como relleno. Prioriza noticias verificadas recientes, incluyendo comunicados reales de Rockstar sobre seguridad si existen. Sin dos noticias verificadas, informa del déficit.

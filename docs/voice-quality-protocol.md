@@ -19,3 +19,6 @@ Voz neuronal natural, nítida, fluida y expresiva. No se promete indistinguibili
 
 ## Entregables por prueba
 ID de vídeo y canal, guion y texto de síntesis, motor/versión/voz/config, licencia, WAV baseline y candidatos, informe de defectos por frase con timestamps, métricas ASR y acústicas, comparación perceptiva documentada, duración/latencia/recursos, cambios y rollback, estado final y limitaciones. Usa fixtures de ambos canales sin publicar; evita incluir archivos de audio grandes en Git. No afirmar que los agentes se ejecutaron sin resultados reales.
+
+## Extensión de energía e interpretación
+Aplicar docs/voice-energy-breaking-news.md para adaptar guion a habla natural, comparar tomas expresivas, controlar ritmo variable, contexto entre escenas y energía sin gritos. Los criterios de escucha independiente y límites de reparación se mantienen.
