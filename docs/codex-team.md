@@ -1,6 +1,6 @@
 # Equipo VICE RADAR para Codex
 
-72 perfiles nativos del proyecto, no 72 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
+82 perfiles nativos del proyecto, no 82 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
 
 | Perfil | Especialidad |
 |---|---|
@@ -105,3 +105,20 @@ En un checkout actualizado, abre una sesión nueva de Codex y pide que delegue u
 ## Prompt maestro de producción
 
 [Production Master Prompt / Cinematic v6](production-master-prompt.md). Se aplica a pilotos y nuevos episodios con evidencia verificable. Los perfiles no son procesos permanentes ni una automatización de publicación.
+
+## Departamento de calidad de voz — 10 perfiles adicionales
+
+| Perfil | Especialidad |
+|---|---|
+| voice_humanizer | Naturalidad y detección de voz sintética |
+| speech_fluency | Fluidez y uniones entre frases |
+| phonetic_precision | Precisión fonética y léxico ES |
+| emotional_dynamics | Expresión y dinámica narrativa |
+| breathing_pauses | Respiración y micro-pausas naturales |
+| voice_clarity | Nitidez y defectos acústicos de la voz |
+| tts_optimization | Optimización experimental del motor TTS |
+| voice_intelligibility | Inteligibilidad y correspondencia con guion |
+| voice_auto_repair | Bucle limitado de corrección y regresión |
+| human_voice_auditor | Auditoría perceptiva independiente |
+
+Aplicar [protocolo de calidad de voz](voice-quality-protocol.md) en VICE RADAR y AUTO MIND. Los perfiles no ejecutan el ciclo por sí solos.

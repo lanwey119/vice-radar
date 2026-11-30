@@ -1,10 +1,10 @@
 # VICE RADAR — equipo Codex
 
 ## Misión
-Hasta tres vídeos originales diarios, en español, para YouTube Shorts y TikTok; noticias verificadas sobre GTA VI, visuales relacionados, voz natural, derechos comprobados y coste mínimo. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 72 especialistas están en .codex/agents/.
+Hasta tres vídeos originales diarios, en español, para YouTube Shorts y TikTok; noticias verificadas sobre GTA VI, visuales relacionados, voz natural, derechos comprobados y coste mínimo. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 82 especialistas están en .codex/agents/.
 
 ## Coordinación
-Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 72 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
+Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 82 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
 
 ## Secuencia de producción
 1. Investigación: director_editorial, rockstar_intelligence, pc_performance, trend_research; fact_checker verifica el brief.
@@ -30,3 +30,6 @@ Usa pipeline_architect, ci_reliability, render_engineer, voice_engineer, image_e
 
 ## Producción cinematográfica ampliada
 Para cualquier encargo de imágenes, voz, gameplay, edición o crecimiento, lee y aplica [Production Master Prompt](docs/production-master-prompt.md). El catálogo completo se encuentra en docs/codex-team.md. Usa especialistas avanzados por necesidad, en tandas de seis: primero guion y diseño de planos, luego modelos visuales y voz, después montaje y revisiones independientes visual_qa/audio_qa/mobile_review/quality_gate. Registra derechos por activo; nunca presentes recreaciones como gameplay. Mantén publicación en dry-run durante pilotos.
+
+## Departamento de calidad de voz (10 especialistas adicionales)
+Para cada encargo de mejora de voz de VICE RADAR o AUTO MIND, aplica [el protocolo de calidad de voz](docs/voice-quality-protocol.md). Delega diagnóstico, corrección y auditoría independiente en tandas de máximo seis, con propietarios únicos por archivo. No afirmes que los agentes o el ciclo automático funcionan sin pruebas. No publiques sin PASS de voz y mezcla final, además de los controles existentes.
