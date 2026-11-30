@@ -1,0 +1,512 @@
+[
+  {
+    "id": "vr-20261130-patch",
+    "brand": "VICE RADAR",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "tiktok",
+    "variants": {
+      "control": {
+        "label": "ACTUALIDAD · 30 NOV",
+        "source": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+        "scenes": [
+          {
+            "spoken": "GTA seis acaba de recibir una actualización importante.",
+            "visual": "Original editorial gaming technology illustration, no gameplay or logos"
+          },
+          {
+            "spoken": "Rockstar ha publicado las notas del parche para consolas.",
+            "visual": "Original abstract update icon next to generic gaming console"
+          },
+          {
+            "spoken": "Incluye correcciones de problemas que podían bloquear el progreso.",
+            "visual": "Minimal checkpoint icon and a closed gate opening, editorial graphic"
+          },
+          {
+            "spoken": "También corrige errores relacionados con el guardado automático.",
+            "visual": "Original illustration of a save icon and storage device"
+          },
+          {
+            "spoken": "Y soluciona una anomalía de fotogramas al reanudar en Xbox.",
+            "visual": "Generic console beside abstract frame timing graph, no numbers"
+          },
+          {
+            "spoken": "Eso no equivale a anunciar un nuevo modo de rendimiento.",
+            "visual": "Two distinct abstract performance icons separated by a line"
+          },
+          {
+            "spoken": "Consulta las notas oficiales si tu partida sigue dando problemas.",
+            "visual": "Generic support document illustration, no readable text"
+          },
+          {
+            "spoken": "¿Cuál es el fallo que más te molestaba?",
+            "visual": "Controller resting beside abstract question symbol"
+          }
+        ]
+      },
+      "question": {
+        "label": "ACTUALIDAD · 30 NOV",
+        "source": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+        "scenes": [
+          {
+            "spoken": "¿Tu partida de GTA seis tenía fallos? Esto cambia hoy.",
+            "visual": "Original editorial gaming technology illustration, no gameplay or logos"
+          },
+          {
+            "spoken": "Rockstar ha publicado las notas del parche para consolas.",
+            "visual": "Original abstract update icon next to generic gaming console"
+          },
+          {
+            "spoken": "Incluye correcciones de problemas que podían bloquear el progreso.",
+            "visual": "Minimal checkpoint icon and a closed gate opening, editorial graphic"
+          },
+          {
+            "spoken": "También corrige errores relacionados con el guardado automático.",
+            "visual": "Original illustration of a save icon and storage device"
+          },
+          {
+            "spoken": "Y soluciona una anomalía de fotogramas al reanudar en Xbox.",
+            "visual": "Generic console beside abstract frame timing graph, no numbers"
+          },
+          {
+            "spoken": "Eso no equivale a anunciar un nuevo modo de rendimiento.",
+            "visual": "Two distinct abstract performance icons separated by a line"
+          },
+          {
+            "spoken": "Consulta las notas oficiales si tu partida sigue dando problemas.",
+            "visual": "Generic support document illustration, no readable text"
+          },
+          {
+            "spoken": "¿Cuál es el fallo que más te molestaba?",
+            "visual": "Controller resting beside abstract question symbol"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "vr-20261130-pc",
+    "brand": "VICE RADAR",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "tiktok",
+    "variants": {
+      "control": {
+        "label": "ANÁLISIS · PC",
+        "source": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/plataformas-ediciones-y-versiones-de-grand-theft-auto-vi",
+        "scenes": [
+          {
+            "spoken": "¿Ya hay una versión oficial de GTA seis para ordenador?",
+            "visual": "Original editorial gaming technology illustration, no gameplay or logos"
+          },
+          {
+            "spoken": "Las plataformas que Rockstar enumera son PlayStation cinco y Xbox Series.",
+            "visual": "Generic console and controllers, original editorial illustration"
+          },
+          {
+            "spoken": "Una captura de una tienda no demuestra que exista un lanzamiento.",
+            "visual": "Abstract storefront window with blank product tiles"
+          },
+          {
+            "spoken": "Para confirmarlo, busca un anuncio del propio estudio.",
+            "visual": "Original illustration of a news bulletin and magnifying glass"
+          },
+          {
+            "spoken": "También serviría una ficha oficial de producto para ordenador.",
+            "visual": "Generic computer monitor with empty store card"
+          },
+          {
+            "spoken": "Sin esa prueba, no podemos dar una fecha por confirmada.",
+            "visual": "Calendar with empty squares, no text"
+          },
+          {
+            "spoken": "Distinguir entre una filtración y un anuncio evita falsas expectativas.",
+            "visual": "Two abstract folders, one with question symbol and one with checkmark"
+          },
+          {
+            "spoken": "¿Esperarías a una versión oficial para PC?",
+            "visual": "Desktop gaming setup, original illustration"
+          }
+        ]
+      },
+      "question": {
+        "label": "ANÁLISIS · PC",
+        "source": "https://support.rockstargames.com/articles/4QfG4FmZCf5W1gS8jy4UVT/plataformas-ediciones-y-versiones-de-grand-theft-auto-vi",
+        "scenes": [
+          {
+            "spoken": "Antes de descargar cualquier supuesto GTA seis para PC, mira esto.",
+            "visual": "Original editorial gaming technology illustration, no gameplay or logos"
+          },
+          {
+            "spoken": "Las plataformas que Rockstar enumera son PlayStation cinco y Xbox Series.",
+            "visual": "Generic console and controllers, original editorial illustration"
+          },
+          {
+            "spoken": "Una captura de una tienda no demuestra que exista un lanzamiento.",
+            "visual": "Abstract storefront window with blank product tiles"
+          },
+          {
+            "spoken": "Para confirmarlo, busca un anuncio del propio estudio.",
+            "visual": "Original illustration of a news bulletin and magnifying glass"
+          },
+          {
+            "spoken": "También serviría una ficha oficial de producto para ordenador.",
+            "visual": "Generic computer monitor with empty store card"
+          },
+          {
+            "spoken": "Sin esa prueba, no podemos dar una fecha por confirmada.",
+            "visual": "Calendar with empty squares, no text"
+          },
+          {
+            "spoken": "Distinguir entre una filtración y un anuncio evita falsas expectativas.",
+            "visual": "Two abstract folders, one with question symbol and one with checkmark"
+          },
+          {
+            "spoken": "¿Esperarías a una versión oficial para PC?",
+            "visual": "Desktop gaming setup, original illustration"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261130-lift",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "El ascensor de tu edificio tiene un botón que no debería existir.",
+            "visual": "Empty apartment elevator, mysterious seventh button"
+          },
+          {
+            "spoken": "A medianoche, se abre solo y la luz del siete parpadea.",
+            "visual": "Empty apartment elevator, mysterious seventh button"
+          },
+          {
+            "spoken": "Entras. El espejo refleja el pasillo, pero tú no apareces.",
+            "visual": "Empty elevator mirror, surreal atmosphere"
+          },
+          {
+            "spoken": "En el suelo hay una llave con el número de tu casa.",
+            "visual": "Small brass key on elevator floor"
+          },
+          {
+            "spoken": "El ascensor se detiene. Al otro lado está tu propio salón.",
+            "visual": "Elevator door opening into an empty living room"
+          },
+          {
+            "spoken": "Tu teléfono vibra: un mensaje dice que no entres.",
+            "visual": "Glowing smartphone with no legible text"
+          },
+          {
+            "spoken": "Puedes pulsar bajar o abrir la puerta de tu casa.",
+            "visual": "Elevator controls and apartment doorway"
+          },
+          {
+            "spoken": "Yo bajaría. ¿Tú qué harías?",
+            "visual": "Empty elevator seen from hallway"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Solo hay seis plantas. ¿Por qué el ascensor marca siete?",
+            "visual": "Empty apartment elevator, mysterious seventh button"
+          },
+          {
+            "spoken": "A medianoche, se abre solo y la luz del siete parpadea.",
+            "visual": "Empty apartment elevator, mysterious seventh button"
+          },
+          {
+            "spoken": "Entras. El espejo refleja el pasillo, pero tú no apareces.",
+            "visual": "Empty elevator mirror, surreal atmosphere"
+          },
+          {
+            "spoken": "En el suelo hay una llave con el número de tu casa.",
+            "visual": "Small brass key on elevator floor"
+          },
+          {
+            "spoken": "El ascensor se detiene. Al otro lado está tu propio salón.",
+            "visual": "Elevator door opening into an empty living room"
+          },
+          {
+            "spoken": "Tu teléfono vibra: un mensaje dice que no entres.",
+            "visual": "Glowing smartphone with no legible text"
+          },
+          {
+            "spoken": "Puedes pulsar bajar o abrir la puerta de tu casa.",
+            "visual": "Elevator controls and apartment doorway"
+          },
+          {
+            "spoken": "Yo bajaría. ¿Tú qué harías?",
+            "visual": "Empty elevator seen from hallway"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261130-clock",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Tu reloj acaba de recibir un mensaje del futuro.",
+            "visual": "Wristwatch beside a desk lamp"
+          },
+          {
+            "spoken": "Te avisa de que en cinco segundos se apagará la lámpara.",
+            "visual": "Wristwatch beside a desk lamp"
+          },
+          {
+            "spoken": "Cuentas hasta cinco y la habitación queda a oscuras.",
+            "visual": "Dark room with extinguished lamp"
+          },
+          {
+            "spoken": "Luego aparece otro aviso: no abras la ventana.",
+            "visual": "Window curtains in dark room"
+          },
+          {
+            "spoken": "Algo golpea el cristal tres veces, aunque vives en un cuarto piso.",
+            "visual": "Rain on an upstairs window, no person"
+          },
+          {
+            "spoken": "El último mensaje dice que puedes cambiar el futuro.",
+            "visual": "Glowing wristwatch, abstract blank notification"
+          },
+          {
+            "spoken": "Apagas el reloj o esperas a que llegue el siguiente mensaje.",
+            "visual": "Wristwatch on table next to a switch"
+          },
+          {
+            "spoken": "¿Qué opción eliges?",
+            "visual": "Empty shadowy room"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "A las tres y doce tu reloj predice lo que vas a hacer.",
+            "visual": "Wristwatch beside a desk lamp"
+          },
+          {
+            "spoken": "Te avisa de que en cinco segundos se apagará la lámpara.",
+            "visual": "Wristwatch beside a desk lamp"
+          },
+          {
+            "spoken": "Cuentas hasta cinco y la habitación queda a oscuras.",
+            "visual": "Dark room with extinguished lamp"
+          },
+          {
+            "spoken": "Luego aparece otro aviso: no abras la ventana.",
+            "visual": "Window curtains in dark room"
+          },
+          {
+            "spoken": "Algo golpea el cristal tres veces, aunque vives en un cuarto piso.",
+            "visual": "Rain on an upstairs window, no person"
+          },
+          {
+            "spoken": "El último mensaje dice que puedes cambiar el futuro.",
+            "visual": "Glowing wristwatch, abstract blank notification"
+          },
+          {
+            "spoken": "Apagas el reloj o esperas a que llegue el siguiente mensaje.",
+            "visual": "Wristwatch on table next to a switch"
+          },
+          {
+            "spoken": "¿Qué opción eliges?",
+            "visual": "Empty shadowy room"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261130-library",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "En una biblioteca encuentras un libro con tu nombre.",
+            "visual": "Open notebook, breakfast still life"
+          },
+          {
+            "spoken": "La primera página describe lo que desayunaste esta mañana.",
+            "visual": "Open notebook, breakfast still life"
+          },
+          {
+            "spoken": "La segunda cuenta cómo llegaste a la biblioteca.",
+            "visual": "Long empty library corridor"
+          },
+          {
+            "spoken": "Pasas otra página y describe lo que estás haciendo ahora.",
+            "visual": "Open book on wooden reading table"
+          },
+          {
+            "spoken": "La última página todavía está en blanco.",
+            "visual": "Blank final page illuminated by desk lamp"
+          },
+          {
+            "spoken": "Junto al libro hay un lápiz y una nota: escribe tu salida.",
+            "visual": "Pencil beside blank paper"
+          },
+          {
+            "spoken": "Puedes cerrar el libro o escribir cómo termina la historia.",
+            "visual": "Book cover and pencil side by side"
+          },
+          {
+            "spoken": "¿Te atreverías a escribir el final?",
+            "visual": "Quiet library exit door"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "El libro que acabas de abrir cuenta exactamente tu día.",
+            "visual": "Open notebook, breakfast still life"
+          },
+          {
+            "spoken": "La primera página describe lo que desayunaste esta mañana.",
+            "visual": "Open notebook, breakfast still life"
+          },
+          {
+            "spoken": "La segunda cuenta cómo llegaste a la biblioteca.",
+            "visual": "Long empty library corridor"
+          },
+          {
+            "spoken": "Pasas otra página y describe lo que estás haciendo ahora.",
+            "visual": "Open book on wooden reading table"
+          },
+          {
+            "spoken": "La última página todavía está en blanco.",
+            "visual": "Blank final page illuminated by desk lamp"
+          },
+          {
+            "spoken": "Junto al libro hay un lápiz y una nota: escribe tu salida.",
+            "visual": "Pencil beside blank paper"
+          },
+          {
+            "spoken": "Puedes cerrar el libro o escribir cómo termina la historia.",
+            "visual": "Book cover and pencil side by side"
+          },
+          {
+            "spoken": "¿Te atreverías a escribir el final?",
+            "visual": "Quiet library exit door"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261130-radio",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Una radio desconectada empieza a hablar de tu habitación.",
+            "visual": "Old radio and empty chair"
+          },
+          {
+            "spoken": "Primero menciona la silla que acabas de mover.",
+            "visual": "Old radio and empty chair"
+          },
+          {
+            "spoken": "Después describe una llave que escondiste ayer.",
+            "visual": "Small key inside a wooden drawer"
+          },
+          {
+            "spoken": "Buscas el cable: no hay ninguno conectado.",
+            "visual": "Disconnected old radio on a desk"
+          },
+          {
+            "spoken": "Entonces dice que en un minuto llegará una visita.",
+            "visual": "Dark apartment doorway"
+          },
+          {
+            "spoken": "La voz suena idéntica a la tuya, pero mucho más cansada.",
+            "visual": "Radio speaker close-up, atmospheric lighting"
+          },
+          {
+            "spoken": "Puedes salir al pasillo o esperar con la puerta cerrada.",
+            "visual": "Door handle and empty hallway"
+          },
+          {
+            "spoken": "¿Qué harías tú?",
+            "visual": "Quiet radio in dark room"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original creada para AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "La radio no tiene pilas, pero conoce todos tus movimientos.",
+            "visual": "Old radio and empty chair"
+          },
+          {
+            "spoken": "Primero menciona la silla que acabas de mover.",
+            "visual": "Old radio and empty chair"
+          },
+          {
+            "spoken": "Después describe una llave que escondiste ayer.",
+            "visual": "Small key inside a wooden drawer"
+          },
+          {
+            "spoken": "Buscas el cable: no hay ninguno conectado.",
+            "visual": "Disconnected old radio on a desk"
+          },
+          {
+            "spoken": "Entonces dice que en un minuto llegará una visita.",
+            "visual": "Dark apartment doorway"
+          },
+          {
+            "spoken": "La voz suena idéntica a la tuya, pero mucho más cansada.",
+            "visual": "Radio speaker close-up, atmospheric lighting"
+          },
+          {
+            "spoken": "Puedes salir al pasillo o esperar con la puerta cerrada.",
+            "visual": "Door handle and empty hallway"
+          },
+          {
+            "spoken": "¿Qué harías tú?",
+            "visual": "Quiet radio in dark room"
+          }
+        ]
+      }
+    }
+  }
+]

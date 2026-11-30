@@ -1,6 +1,9 @@
 name: VICE RADAR V5 generative pilot
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/growth_candidates_20261130.json'
 permissions:
   contents: read
 concurrency:
@@ -20,7 +23,16 @@ jobs:
           sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
           pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install 'kokoro==0.9.4' soundfile numpy pillow 'diffusers==0.32.2' 'transformers==4.48.3' accelerate safetensors
-      - run: python scripts/render_original_v5.py
+      - name: Plan real editorial candidates without fabricated snapshots
+        run: |
+          printf '[]' > /tmp/growth-snapshots.json
+          python scripts/growth_plan.py --snapshots /tmp/growth-snapshots.json --candidates scripts/growth_candidates_20261130.json --output /tmp/growth-all.json
+          python -c 'import json; d=json.load(open("/tmp/growth-all.json")); json.dump([e for e in d if e["brand"]=="VICE RADAR"][:1],open("/tmp/growth-render.json","w"),ensure_ascii=False)'
+      - name: Render one VICE RADAR episode for independent QA
+        env:
+          EDITORIAL_QUEUE_PATH: /tmp/growth-render.json
+          REQUIRE_GROWTH_DECISION: 'true'
+        run: python scripts/render_original_v5.py
       - uses: actions/upload-artifact@v4
         with:
           name: vice-radar-v5-quality-review
