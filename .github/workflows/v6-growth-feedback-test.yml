@@ -1,0 +1,16 @@
+name: V6 growth feedback self-test
+on:
+  push:
+    paths:
+      - 'scripts/growth_feedback.py'
+      - '.github/workflows/v6-growth-feedback-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  self-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/growth_feedback.py --self-test
