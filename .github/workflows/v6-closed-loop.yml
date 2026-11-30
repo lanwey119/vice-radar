@@ -1,0 +1,36 @@
+name: V6 closed-loop planning and profile validation
+on:
+  push:
+    paths:
+      - 'scripts/growth_plan.py'
+      - 'scripts/growth_feedback.py'
+      - '.codex/agents/**'
+      - '.github/workflows/v6-closed-loop.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/growth_feedback.py --self-test
+      - run: python scripts/growth_plan.py --self-test
+      - run: python -m py_compile scripts/render_original_v5.py scripts/growth_plan.py
+      - name: Validate profile definitions (not agent execution)
+        run: |
+          python - <<'PY'
+          import pathlib, tomllib
+          files=list(pathlib.Path(".codex/agents").glob("*.toml"))
+          names=set()
+          for f in files:
+              d=tomllib.loads(f.read_text())
+              assert d["name"]==f.stem and d["description"] and d["developer_instructions"]
+              assert d["name"] not in names
+              names.add(d["name"])
+          print(f"{len(names)} valid agent definitions; runtime not tested")
+          PY

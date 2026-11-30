@@ -24,8 +24,12 @@ def wrap(d,t,f,w):
         if line and d.textlength(trial,font=f)>w: lines.append(line); line=word
         else: line=trial
     return "\n".join(lines+[line])
-queue=json.loads(Path("scripts/editorial_queue_v5.json").read_text())
+queue=json.loads(Path(os.environ.get("EDITORIAL_QUEUE_PATH","scripts/editorial_queue_v5.json")).read_text())
+if os.environ.get("REQUIRE_GROWTH_DECISION")=="true" and any(not ep.get("growth_decision") for ep in queue):
+    raise ValueError("Growth decision required for each episode")
 for ep in queue:
+    if ep.get("brand","VICE RADAR")!="VICE RADAR" or ep.get("format","short")!="short":
+        raise ValueError("V5 renderer supports only VICE RADAR Shorts; route other formats to their own renderer")
     folder=out/ep["id"]; folder.mkdir(exist_ok=True)
     shots=[]; manifest=[]
     for i,scene in enumerate(ep["scenes"]):
@@ -68,4 +72,4 @@ for ep in queue:
     ff("-i",joined,"-i",bed,"-filter_complex","[0:a]asplit=2[v][side];[1:a][side]sidechaincompress=threshold=0.015:ratio=4[bed];[v][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.8:LRA=7[a]","-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-ar","48000","-ac","2","-b:a","256k","-movflags","+faststart",dest)
     if not 25<=duration<=45: raise ValueError("Duration outside editorial target")
     sp.run(["ffmpeg","-v","error","-i",str(dest),"-f","null","-"],check=True)
-    (out/(ep["id"]+".json")).write_text(json.dumps({"model":model,"scenes":manifest,"status":"review","source":ep["source"]},ensure_ascii=False,indent=2))
+    (out/(ep["id"]+".json")).write_text(json.dumps({"model":model,"scenes":manifest,"status":"review","source":ep["source"],"growth_decision":ep.get("growth_decision"),"brand":ep.get("brand","VICE RADAR"),"format":ep.get("format","short")},ensure_ascii=False,indent=2))

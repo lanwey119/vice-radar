@@ -1,11 +1,6 @@
 name: VICE RADAR V5 generative pilot
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/render-original-v5.yml'
-      - 'scripts/render_original_v5.py'
-      - 'scripts/editorial_queue_v5.json'
 permissions:
   contents: read
 concurrency:
