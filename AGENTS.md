@@ -1,10 +1,10 @@
 # VICE RADAR — equipo Codex
 
 ## Misión
-Objetivo principal: cuatro Shorts diarios AUTO MIND y dos VICE RADAR, y dos vídeos largos originales semanales por marca si capacidad, calidad y permisos permiten; noticias verificadas GTA VI para VICE RADAR e historias originales para AUTO MIND. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 100 especialistas están en .codex/agents/.
+Objetivo principal: cuatro Shorts diarios AUTO MIND y dos VICE RADAR, y dos vídeos largos originales semanales por marca si capacidad, calidad y permisos permiten; noticias verificadas GTA VI para VICE RADAR e historias originales para AUTO MIND. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 110 especialistas están en .codex/agents/.
 
 ## Coordinación
-Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 100 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
+Para tareas complejas, delega explícitamente trabajos independientes a los especialistas nombrados en sus TOML. Máximo 6 hilos simultáneos; usa tandas, cierra hilos terminados y no actives los 110 por rutina. Para tareas simples trabaja directamente. Primero investiga en paralelo, después implementa con propietario único por archivo, después revisa de forma independiente. Espera y sintetiza resultados antes de avanzar. Nunca dos escritores en el mismo archivo. No supongas que se ejecutaron agentes si no hay resultados.
 
 ## Secuencia de producción
 1. Investigación: director_editorial, rockstar_intelligence, pc_performance, trend_research; fact_checker verifica el brief.
@@ -32,4 +32,7 @@ Usa pipeline_architect, ci_reliability, render_engineer, voice_engineer, image_e
 Para cualquier encargo de imágenes, voz, gameplay, edición o crecimiento, lee y aplica [Production Master Prompt](docs/production-master-prompt.md). El catálogo completo se encuentra en docs/codex-team.md. Usa especialistas avanzados por necesidad, en tandas de seis: primero guion y diseño de planos, luego modelos visuales y voz, después montaje y revisiones independientes visual_qa/audio_qa/mobile_review/quality_gate. Registra derechos por activo; nunca presentes recreaciones como gameplay. Mantén publicación en dry-run durante pilotos.
 
 ## Prioridad Growth V6
-Para producción, crecimiento, publicidad y monetización de ambas marcas, aplica obligatoriamente [Growth V6](docs/growth-agents-v6.md), que amplía el equipo en 28 perfiles. Esta sección sustituye objetivos de volumen y alcance anteriores cuando sean incompatibles. Conserva cuentas separadas. Empieza por métricas reales y termina por comprobar que el aprendizaje se aplicó al siguiente vídeo. La publicidad de pago queda en modo planificación, presupuesto adicional cero. No ejecutar los 100 perfiles simultáneamente. No mezclar tareas de investigación y publicación; solo coordinador autorizado envía tras QA y permisos.
+Para producción, crecimiento, publicidad y monetización de ambas marcas, aplica obligatoriamente [Growth V6](docs/growth-agents-v6.md), que amplía el equipo en 28 perfiles. Esta sección sustituye objetivos de volumen y alcance anteriores cuando sean incompatibles. Conserva cuentas separadas. Empieza por métricas reales y termina por comprobar que el aprendizaje se aplicó al siguiente vídeo. La publicidad de pago queda en modo planificación, presupuesto adicional cero. No ejecutar los 110 perfiles simultáneamente. No mezclar tareas de investigación y publicación; solo coordinador autorizado envía tras QA y permisos.
+
+## Desbloqueo operativo prioritario
+Aplica [Equipo de desbloqueo V6](docs/ops-unblock-v6.md) para ejecución real de agentes, trazabilidad aprendizaje-render, AUTO MIND, QA y publicación. Sus 10 perfiles complementan los 100 existentes. No confundir configuración con ejecución ni artefacto REVIEW con final.

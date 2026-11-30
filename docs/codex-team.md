@@ -1,6 +1,6 @@
 # Equipo VICE RADAR para Codex
 
-100 perfiles nativos del proyecto, no 72 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
+110 perfiles nativos del proyecto, no 72 procesos permanentes. Abre el repositorio actualizado en Codex local (app, CLI o IDE), confía en el proyecto si corresponde y pide al agente principal que delegue. Los modelos y permisos se heredan de la sesión; máximo seis hilos a la vez. No requiere contratar una API para definir los perfiles, pero la ejecución consume cuota de Codex y las herramientas externas pueden tener costes.
 
 | Perfil | Especialidad |
 |---|---|
@@ -110,3 +110,7 @@ En un checkout actualizado, abre una sesión nueva de Codex y pide que delegue u
 ## Ampliación Growth V6 — 28 perfiles
 
 Consulta [Growth V6](growth-agents-v6.md) para el inventario y contrato operativo de los nuevos perfiles, aplicable a ambas marcas.
+
+
+## Desbloqueo operativo — 10 perfiles adicionales
+Consulta [Equipo de desbloqueo V6](ops-unblock-v6.md) para el inventario y los criterios de cierre.
