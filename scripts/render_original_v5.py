@@ -14,7 +14,7 @@ pipe=StableDiffusionPipeline.from_pretrained(model,torch_dtype=torch.float16 if 
 pipe.enable_attention_slicing()
 if device=="cpu": torch.set_num_threads(4)
 voice=KPipeline(lang_code="e",repo_id="hexgrad/Kokoro-82M")
-out=Path("output-v5"); out.mkdir(exist_ok=True)
+out=Path(os.environ.get("RENDER_OUTPUT_PATH","output-v5")); out.mkdir(exist_ok=True)
 def ff(*args): sp.run(["ffmpeg","-y","-v","error",*map(str,args)],check=True)
 def font(n): return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",n)
 def wrap(d,t,f,w):
@@ -28,16 +28,20 @@ queue=json.loads(Path(os.environ.get("EDITORIAL_QUEUE_PATH","scripts/editorial_q
 if os.environ.get("REQUIRE_GROWTH_DECISION")=="true" and any(not ep.get("growth_decision") for ep in queue):
     raise ValueError("Growth decision required for each episode")
 for ep in queue:
-    if ep.get("brand","VICE RADAR")!="VICE RADAR" or ep.get("format","short")!="short":
-        raise ValueError("V5 renderer supports only VICE RADAR Shorts; route other formats to their own renderer")
+    brand=ep.get("brand","VICE RADAR")
+    if brand not in ("VICE RADAR","AUTO MIND") or ep.get("format","short")!="short":
+        raise ValueError("Renderer supports only short-form VICE RADAR and AUTO MIND")
+    horror=brand=="AUTO MIND"
+    accent="#e6ab76" if horror else "#ff72bf"
+    theme=", cinematic psychological mystery fiction, moody warm light and deep shadows, recognizable objects, vertical composition, no text, no logos" if horror else ", realistic cinematic editorial illustration, restrained magenta and cyan accent lighting, recognizable objects, vertical composition, no text, no logos"
     folder=out/ep["id"]; folder.mkdir(exist_ok=True)
     shots=[]; manifest=[]
     for i,scene in enumerate(ep["scenes"]):
         spoken=scene["spoken"]; prompt=scene["visual"]
         for attempt in range(3):
-            seed=20261126+i+attempt*1009
+            seed=int.from_bytes(__import__("hashlib").sha256(ep["id"].encode()).digest()[:4],"big")+i+attempt*1009
             safe_prompt=prompt if attempt==0 else "Family friendly technology editorial still life, objects only, no people, "+prompt
-            result=pipe(safe_prompt+", realistic cinematic editorial illustration, restrained magenta and cyan accent lighting, recognizable objects, vertical composition, no text, no logos",negative_prompt="text, watermark, logo, blurry, screenshot, gameplay interface, nudity, sexual content, violence, people",width=384,height=640,num_inference_steps=20,guidance_scale=7.5,generator=torch.Generator(device=device).manual_seed(seed))
+            result=pipe(safe_prompt+theme,negative_prompt="text, watermark, logo, blurry, screenshot, gameplay interface, nudity, sexual content, violence, people",width=384,height=640,num_inference_steps=20,guidance_scale=7.5,generator=torch.Generator(device=device).manual_seed(seed))
             if result.nsfw_content_detected is not None and not any(result.nsfw_content_detected):
                 break
             print(f"Scene {i}: rejected image discarded, attempt {attempt+1}",flush=True)
@@ -47,13 +51,13 @@ for ep in queue:
         im=ImageOps.fit(result.images[0].convert("RGB"),(1080,1920),method=Image.Resampling.LANCZOS)
         overlay=Image.new("RGBA",im.size); d=ImageDraw.Draw(overlay)
         d.rectangle((0,0,1080,260),fill=(12,7,24,220))
-        d.text((65,75),"VICE RADAR NEWS",font=font(52),fill="#ff72bf")
+        d.text((65,75),("AUTO MIND" if horror else "VICE RADAR NEWS"),font=font(52),fill=accent)
         d.text((65,150),ep["label"],font=font(32),fill="white")
         d.rectangle((0,1300,1080,1920),fill=(12,7,24,220))
         caption=wrap(d,spoken,font(53),940)
         if d.multiline_textbbox((65,1390),caption,font=font(53),spacing=12)[3]>1740: raise ValueError("Caption overflow")
         d.multiline_text((65,1390),caption,font=font(53),fill="white",spacing=12)
-        d.text((65,1780),"ILUSTRACIÓN IA · NO GAMEPLAY",font=font(30),fill="#ff72bf")
+        d.text((65,1780),("FICCIÓN · ILUSTRACIÓN IA" if horror else "ILUSTRACIÓN IA · NO GAMEPLAY"),font=font(30),fill=accent)
         frame=folder/f"frame-{i:02}.png"; Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB").save(frame)
         audio=np.concatenate([a for _,_,a in voice(spoken,voice="em_alex") if a is not None])
         wav=folder/f"{i}.wav"; sf.write(wav,audio,24000); duration=len(audio)/24000
