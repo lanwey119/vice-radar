@@ -1,0 +1,24 @@
+name: AUTO MIND motion adapter validation
+on:
+  push:
+    paths:
+      - 'scripts/render_automind_motion.py'
+      - '.github/workflows/automind-motion-test.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m py_compile scripts/render_automind_motion.py
+      - run: python scripts/render_automind_motion.py --self-test
+      - run: python scripts/growth_feedback.py --self-test
+      - run: python scripts/growth_plan.py --self-test
