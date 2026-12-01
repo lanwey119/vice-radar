@@ -1,0 +1,464 @@
+[
+  {
+    "id": "vr-20261201-awards",
+    "brand": "VICE RADAR",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "tiktok",
+    "variants": {
+      "control": {
+        "label": "ACTUALIDAD · PREMIOS",
+        "source": "https://thegameawards.com/brackets/players-voice-1",
+        "scenes": [
+          {
+            "spoken": "GTA seis compite por un premio que deciden directamente los jugadores.",
+            "visual": "Original editorial animation concept, generic trophy and controller"
+          },
+          {
+            "spoken": "Está nominado a Players Voice en The Game Awards de dos mil veintiséis.",
+            "visual": "Three anonymous award podiums, no logos"
+          },
+          {
+            "spoken": "Esta categoría se decide por los votos de los fans, no por el jurado.",
+            "visual": "Abstract ballot entering a voting box"
+          },
+          {
+            "spoken": "Hay tres rondas y los juegos avanzan según el apoyo recibido.",
+            "visual": "Three-stage bracket graphic without readable text"
+          },
+          {
+            "spoken": "El ganador se conocerá el diez de diciembre durante la gala.",
+            "visual": "Calendar and stage spotlight, editorial illustration"
+          },
+          {
+            "spoken": "Una nominación no significa que el juego ya haya ganado.",
+            "visual": "Two trophies separated by a question mark"
+          },
+          {
+            "spoken": "¿Crees que GTA seis merece el premio del público?",
+            "visual": "Controller beside two abstract voting choices"
+          }
+        ]
+      },
+      "question": {
+        "label": "ACTUALIDAD · PREMIOS",
+        "source": "https://thegameawards.com/brackets/players-voice-1",
+        "scenes": [
+          {
+            "spoken": "¿Puede GTA seis ganar el premio que eligen los propios jugadores?",
+            "visual": "Original editorial animation concept, generic trophy and controller"
+          },
+          {
+            "spoken": "Está nominado a Players Voice en The Game Awards de dos mil veintiséis.",
+            "visual": "Three anonymous award podiums, no logos"
+          },
+          {
+            "spoken": "Esta categoría se decide por los votos de los fans, no por el jurado.",
+            "visual": "Abstract ballot entering a voting box"
+          },
+          {
+            "spoken": "Hay tres rondas y los juegos avanzan según el apoyo recibido.",
+            "visual": "Three-stage bracket graphic without readable text"
+          },
+          {
+            "spoken": "El ganador se conocerá el diez de diciembre durante la gala.",
+            "visual": "Calendar and stage spotlight, editorial illustration"
+          },
+          {
+            "spoken": "Una nominación no significa que el juego ya haya ganado.",
+            "visual": "Two trophies separated by a question mark"
+          },
+          {
+            "spoken": "¿Crees que GTA seis merece el premio del público?",
+            "visual": "Controller beside two abstract voting choices"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "vr-20261201-steam",
+    "brand": "VICE RADAR",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "tiktok",
+    "variants": {
+      "control": {
+        "label": "ACTUALIDAD · PC",
+        "source": "https://steamdb.com/en/steam/red-dead-redemption-2-100000-steam-players",
+        "scenes": [
+          {
+            "spoken": "Otro juego de Rockstar acaba de romper su récord en Steam.",
+            "visual": "Original animated editorial illustration of desktop and western landscape"
+          },
+          {
+            "spoken": "Red Dead Redemption dos superó los cien mil jugadores simultáneos el veintinueve de noviembre.",
+            "visual": "Original rising graph without invented numbers, western silhouette"
+          },
+          {
+            "spoken": "Es su mayor pico desde que llegó a Steam en dos mil diecinueve.",
+            "visual": "Calendar and chart with highlighted final point"
+          },
+          {
+            "spoken": "El crecimiento coincide con el estreno de GTA seis en consolas.",
+            "visual": "Original console and desktop side by side"
+          },
+          {
+            "spoken": "Las rebajas también contribuyen; no podemos atribuirlo todo a GTA.",
+            "visual": "Generic discount tag alongside a rising graph"
+          },
+          {
+            "spoken": "Rockstar todavía no ha anunciado una versión de GTA seis para ordenador.",
+            "visual": "Desktop monitor with blank release calendar"
+          },
+          {
+            "spoken": "¿Estás jugando a Red Dead mientras esperas?",
+            "visual": "Generic western horizon and game controller"
+          }
+        ]
+      },
+      "question": {
+        "label": "ACTUALIDAD · PC",
+        "source": "https://steamdb.com/en/steam/red-dead-redemption-2-100000-steam-players",
+        "scenes": [
+          {
+            "spoken": "¿Por qué Red Dead Redemption dos rompe récords justo después de salir GTA seis?",
+            "visual": "Original animated editorial illustration of desktop and western landscape"
+          },
+          {
+            "spoken": "Red Dead Redemption dos superó los cien mil jugadores simultáneos el veintinueve de noviembre.",
+            "visual": "Original rising graph without invented numbers, western silhouette"
+          },
+          {
+            "spoken": "Es su mayor pico desde que llegó a Steam en dos mil diecinueve.",
+            "visual": "Calendar and chart with highlighted final point"
+          },
+          {
+            "spoken": "El crecimiento coincide con el estreno de GTA seis en consolas.",
+            "visual": "Original console and desktop side by side"
+          },
+          {
+            "spoken": "Las rebajas también contribuyen; no podemos atribuirlo todo a GTA.",
+            "visual": "Generic discount tag alongside a rising graph"
+          },
+          {
+            "spoken": "Rockstar todavía no ha anunciado una versión de GTA seis para ordenador.",
+            "visual": "Desktop monitor with blank release calendar"
+          },
+          {
+            "spoken": "¿Estás jugando a Red Dead mientras esperas?",
+            "visual": "Generic western horizon and game controller"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261201-tunnel",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "El túnel está cerrado desde hace veinte años, pero alguien acaba de encender las luces.",
+            "visual": "POV realistic abandoned tunnel, flickering lights advancing in sequence, moving camera, no creature"
+          },
+          {
+            "spoken": "Entras buscando la salida de emergencia. Las luces se apagan detrás de ti.",
+            "visual": "Continuous camera walking forward, lights extinguishing behind"
+          },
+          {
+            "spoken": "Escuchas pasos que se detienen exactamente cuando tú paras.",
+            "visual": "POV camera freezes, distant dust drifting, no visible creature"
+          },
+          {
+            "spoken": "Una puerta metálica se abre sola. Dentro hay una radio que pronuncia tu nombre.",
+            "visual": "Moving camera towards door opening, radio vibrating, practical light"
+          },
+          {
+            "spoken": "La radio susurra: no mires el techo.",
+            "visual": "Slow upward camera tilt stopped before ceiling, oppressive darkness"
+          },
+          {
+            "spoken": "Una mano demasiado larga desciende desde las vigas.",
+            "visual": "Late partial creature reveal, elongated non-graphic hand, practical shadows"
+          },
+          {
+            "spoken": "A: corres hacia la luz. B: te escondes detrás de la puerta. ¿Qué eliges?",
+            "visual": "POV two escape routes, creature silhouette far behind, hold for choice overlay"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Hay alguien siguiendo tus pasos dentro de un túnel clausurado.",
+            "visual": "POV realistic abandoned tunnel, flickering lights advancing in sequence, moving camera, no creature"
+          },
+          {
+            "spoken": "Entras buscando la salida de emergencia. Las luces se apagan detrás de ti.",
+            "visual": "Continuous camera walking forward, lights extinguishing behind"
+          },
+          {
+            "spoken": "Escuchas pasos que se detienen exactamente cuando tú paras.",
+            "visual": "POV camera freezes, distant dust drifting, no visible creature"
+          },
+          {
+            "spoken": "Una puerta metálica se abre sola. Dentro hay una radio que pronuncia tu nombre.",
+            "visual": "Moving camera towards door opening, radio vibrating, practical light"
+          },
+          {
+            "spoken": "La radio susurra: no mires el techo.",
+            "visual": "Slow upward camera tilt stopped before ceiling, oppressive darkness"
+          },
+          {
+            "spoken": "Una mano demasiado larga desciende desde las vigas.",
+            "visual": "Late partial creature reveal, elongated non-graphic hand, practical shadows"
+          },
+          {
+            "spoken": "A: corres hacia la luz. B: te escondes detrás de la puerta. ¿Qué eliges?",
+            "visual": "POV two escape routes, creature silhouette far behind, hold for choice overlay"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261201-hotel",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "En el hotel te entregan una llave con el número cero.",
+            "visual": "POV hotel reception, hand receives old brass key, cinematic realism"
+          },
+          {
+            "spoken": "El recepcionista te pide que no respondas a ninguna llamada.",
+            "visual": "Slow tracking down empty corridor, receptionist silhouette left behind"
+          },
+          {
+            "spoken": "Cuando llegas a la habitación, suena un teléfono desconectado.",
+            "visual": "Phone rattles on bedside table, disconnected cable visible"
+          },
+          {
+            "spoken": "Al otro lado escuchas tu propia voz pidiendo ayuda.",
+            "visual": "Camera pushes toward shaking phone, shadows moving on curtains"
+          },
+          {
+            "spoken": "La cerradura gira desde fuera, aunque tienes la llave en la mano.",
+            "visual": "Close-up lock turning, tense practical light"
+          },
+          {
+            "spoken": "Por debajo de la puerta aparecen unos dedos que no parecen humanos.",
+            "visual": "Late partial creature fingers reaching under door, non-graphic"
+          },
+          {
+            "spoken": "A: abres la ventana. B: bloqueas la puerta. ¿Qué eliges?",
+            "visual": "POV window and door, moving curtain, two choice overlay safe area"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "La habitación cero no aparece en el plano del hotel.",
+            "visual": "POV hotel reception, hand receives old brass key, cinematic realism"
+          },
+          {
+            "spoken": "El recepcionista te pide que no respondas a ninguna llamada.",
+            "visual": "Slow tracking down empty corridor, receptionist silhouette left behind"
+          },
+          {
+            "spoken": "Cuando llegas a la habitación, suena un teléfono desconectado.",
+            "visual": "Phone rattles on bedside table, disconnected cable visible"
+          },
+          {
+            "spoken": "Al otro lado escuchas tu propia voz pidiendo ayuda.",
+            "visual": "Camera pushes toward shaking phone, shadows moving on curtains"
+          },
+          {
+            "spoken": "La cerradura gira desde fuera, aunque tienes la llave en la mano.",
+            "visual": "Close-up lock turning, tense practical light"
+          },
+          {
+            "spoken": "Por debajo de la puerta aparecen unos dedos que no parecen humanos.",
+            "visual": "Late partial creature fingers reaching under door, non-graphic"
+          },
+          {
+            "spoken": "A: abres la ventana. B: bloqueas la puerta. ¿Qué eliges?",
+            "visual": "POV window and door, moving curtain, two choice overlay safe area"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261201-station",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "El último tren llega a una estación que no existe en el mapa.",
+            "visual": "Moving train slowing at deserted underground station, POV"
+          },
+          {
+            "spoken": "Las puertas se abren y todas las pantallas muestran tu fecha de nacimiento.",
+            "visual": "POV moving along train doorway, glowing displays blank for overlay"
+          },
+          {
+            "spoken": "El altavoz anuncia que tienes diez segundos para bajar.",
+            "visual": "Empty platform, countdown overlay space, flickering fluorescent light"
+          },
+          {
+            "spoken": "En el cristal ves que el vagón está lleno, pero al girarte no hay nadie.",
+            "visual": "Surreal reflections move in glass, empty seats"
+          },
+          {
+            "spoken": "Las puertas empiezan a cerrarse. Algo golpea desde el vagón de atrás.",
+            "visual": "Camera turns toward dark connecting door, tremor"
+          },
+          {
+            "spoken": "Una figura demasiado alta aparece un instante detrás del cristal.",
+            "visual": "Late partial monster silhouette behind frosted glass, no gore"
+          },
+          {
+            "spoken": "A: saltas al andén. B: te quedas en el tren. Decide rápido.",
+            "visual": "Two routes visible, moving doors, original choice overlay"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Tu tren acaba de parar en una estación que no debería existir.",
+            "visual": "Moving train slowing at deserted underground station, POV"
+          },
+          {
+            "spoken": "Las puertas se abren y todas las pantallas muestran tu fecha de nacimiento.",
+            "visual": "POV moving along train doorway, glowing displays blank for overlay"
+          },
+          {
+            "spoken": "El altavoz anuncia que tienes diez segundos para bajar.",
+            "visual": "Empty platform, countdown overlay space, flickering fluorescent light"
+          },
+          {
+            "spoken": "En el cristal ves que el vagón está lleno, pero al girarte no hay nadie.",
+            "visual": "Surreal reflections move in glass, empty seats"
+          },
+          {
+            "spoken": "Las puertas empiezan a cerrarse. Algo golpea desde el vagón de atrás.",
+            "visual": "Camera turns toward dark connecting door, tremor"
+          },
+          {
+            "spoken": "Una figura demasiado alta aparece un instante detrás del cristal.",
+            "visual": "Late partial monster silhouette behind frosted glass, no gore"
+          },
+          {
+            "spoken": "A: saltas al andén. B: te quedas en el tren. Decide rápido.",
+            "visual": "Two routes visible, moving doors, original choice overlay"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "am-20261201-cabin",
+    "brand": "AUTO MIND",
+    "format": "short",
+    "experiment": "hook",
+    "learning_platform": "youtube",
+    "variants": {
+      "control": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "En una cabaña perdida encuentras una cámara que graba lo que ocurrirá mañana.",
+            "visual": "POV cabin, handheld camera on wooden desk, snow blowing outside"
+          },
+          {
+            "spoken": "La grabación te muestra sentado exactamente donde estás ahora.",
+            "visual": "Camera screen with empty overlay area, slow push"
+          },
+          {
+            "spoken": "En el vídeo, una sombra se acerca por detrás de tu silla.",
+            "visual": "Shadow moves across wooden wall in playback, no creature yet"
+          },
+          {
+            "spoken": "Giras la cabeza. No hay nadie. La grabación sigue avanzando.",
+            "visual": "Handheld whip pan then stillness, fireplace flicker"
+          },
+          {
+            "spoken": "La pantalla muestra la puerta abriéndose. Entonces escuchas la cerradura.",
+            "visual": "Door handle turns slowly, realistic lighting"
+          },
+          {
+            "spoken": "En el reflejo del cristal aparece una cabeza que no es humana.",
+            "visual": "Late partial creature reflection, atmospheric and non-graphic"
+          },
+          {
+            "spoken": "A: destruyes la cámara. B: miras el siguiente segundo. ¿Qué eliges?",
+            "visual": "Camera in hands, door in background moving, choice overlay space"
+          }
+        ]
+      },
+      "question": {
+        "label": "FICCIÓN ORIGINAL",
+        "source": "Ficción original AUTO MIND",
+        "scenes": [
+          {
+            "spoken": "Has encontrado una grabación de tu futuro. No deberías verla.",
+            "visual": "POV cabin, handheld camera on wooden desk, snow blowing outside"
+          },
+          {
+            "spoken": "La grabación te muestra sentado exactamente donde estás ahora.",
+            "visual": "Camera screen with empty overlay area, slow push"
+          },
+          {
+            "spoken": "En el vídeo, una sombra se acerca por detrás de tu silla.",
+            "visual": "Shadow moves across wooden wall in playback, no creature yet"
+          },
+          {
+            "spoken": "Giras la cabeza. No hay nadie. La grabación sigue avanzando.",
+            "visual": "Handheld whip pan then stillness, fireplace flicker"
+          },
+          {
+            "spoken": "La pantalla muestra la puerta abriéndose. Entonces escuchas la cerradura.",
+            "visual": "Door handle turns slowly, realistic lighting"
+          },
+          {
+            "spoken": "En el reflejo del cristal aparece una cabeza que no es humana.",
+            "visual": "Late partial creature reflection, atmospheric and non-graphic"
+          },
+          {
+            "spoken": "A: destruyes la cámara. B: miras el siguiente segundo. ¿Qué eliges?",
+            "visual": "Camera in hands, door in background moving, choice overlay space"
+          }
+        ]
+      }
+    }
+  }
+]
