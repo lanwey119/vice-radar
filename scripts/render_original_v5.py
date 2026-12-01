@@ -36,6 +36,9 @@ for ep in queue:
     theme=", cinematic psychological mystery fiction, moody warm light and deep shadows, recognizable objects, vertical composition, no text, no logos" if horror else ", realistic cinematic editorial illustration, restrained magenta and cyan accent lighting, recognizable objects, vertical composition, no text, no logos"
     folder=out/ep["id"]; folder.mkdir(exist_ok=True)
     shots=[]; manifest=[]
+    voice_id=os.environ.get("HORROR_VOICE" if horror else "NEWS_VOICE","em_alex")
+    speed=float(os.environ.get("HORROR_VOICE_SPEED" if horror else "NEWS_VOICE_SPEED","0.94" if horror else "1.03"))
+    if not 0.8 <= speed <= 1.2: raise ValueError("Voice speed outside supported range")
     for i,scene in enumerate(ep["scenes"]):
         spoken=scene["spoken"]; prompt=scene["visual"]
         for attempt in range(3):
@@ -59,10 +62,14 @@ for ep in queue:
         d.multiline_text((65,1390),caption,font=font(53),fill="white",spacing=12)
         d.text((65,1780),("FICCIÓN · ILUSTRACIÓN IA" if horror else "ILUSTRACIÓN IA · NO GAMEPLAY"),font=font(30),fill=accent)
         frame=folder/f"frame-{i:02}.png"; Image.alpha_composite(im.convert("RGBA"),overlay).convert("RGB").save(frame)
-        audio=np.concatenate([a for _,_,a in voice(spoken,voice="em_alex") if a is not None])
+        chunks=[np.asarray(a,dtype=np.float32) for _,_,a in voice(spoken,voice=voice_id,speed=speed) if a is not None]
+        if not chunks: raise RuntimeError("Empty narration")
+        audio=np.concatenate(chunks)
+        if not np.isfinite(audio).all() or np.max(np.abs(audio)) < 0.001: raise RuntimeError("Invalid narration")
+        audio=np.pad(audio,(1200,2400))
         wav=folder/f"{i}.wav"; sf.write(wav,audio,24000); duration=len(audio)/24000
         shot=folder/f"{i}.mp4"
-        ff("-loop","1","-i",frame,"-i",wav,"-vf","scale=1200:2134,zoompan=z='min(1.05,1+on*0.0004)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,setsar=1","-af","loudnorm=I=-14:TP=-1.5:LRA=7","-t",duration,"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-ar","48000","-ac","2","-b:a","256k",shot)
+        ff("-loop","1","-i",frame,"-i",wav,"-vf","scale=1200:2134,zoompan=z='min(1.05,1+on*0.0004)':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d=1:s=1080x1920:fps=30,setsar=1","-t",duration,"-c:v","libx264","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-ar","48000","-ac","2","-b:a","256k",shot)
         shots.append(shot.resolve()); manifest.append({"spoken":spoken,"prompt":prompt,"seed":seed,"duration":duration,"image":raw.name})
     listing=folder/"concat.txt"; listing.write_text("".join("file '"+str(s)+"'\n" for s in shots))
     dest=out/(ep["id"]+".mp4")
@@ -76,4 +83,4 @@ for ep in queue:
     ff("-i",joined,"-i",bed,"-filter_complex","[0:a]asplit=2[v][side];[1:a][side]sidechaincompress=threshold=0.015:ratio=4[bed];[v][bed]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.8:LRA=7[a]","-map","0:v","-map","[a]","-c:v","copy","-c:a","aac","-ar","48000","-ac","2","-b:a","256k","-movflags","+faststart",dest)
     if not 25<=duration<=45: raise ValueError("Duration outside editorial target")
     sp.run(["ffmpeg","-v","error","-i",str(dest),"-f","null","-"],check=True)
-    (out/(ep["id"]+".json")).write_text(json.dumps({"model":model,"scenes":manifest,"status":"review","source":ep["source"],"growth_decision":ep.get("growth_decision"),"brand":ep.get("brand","VICE RADAR"),"format":ep.get("format","short")},ensure_ascii=False,indent=2))
+    (out/(ep["id"]+".json")).write_text(json.dumps({"model":model,"scenes":manifest,"status":"review","voice_id":voice_id,"voice_speed":speed,"source":ep["source"],"growth_decision":ep.get("growth_decision"),"brand":ep.get("brand","VICE RADAR"),"format":ep.get("format","short")},ensure_ascii=False,indent=2))
