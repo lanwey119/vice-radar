@@ -1,9 +1,10 @@
-name: VICE RADAR V5 generative pilot
+name: VICE RADAR V5 editorial review render
 on:
   workflow_dispatch:
   push:
     paths:
-      - 'scripts/growth_candidates_20261130.json'
+      - 'scripts/growth_candidates_20261201.json'
+      - '.github/workflows/render-original-v5.yml'
 permissions:
   contents: read
 concurrency:
@@ -11,10 +12,17 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        episode: [vr-20261201-awards, vr-20261201-steam]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -23,18 +31,29 @@ jobs:
           sudo apt-get install -y ffmpeg espeak-ng fonts-dejavu-core
           pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install 'kokoro==0.9.4' soundfile numpy pillow 'diffusers==0.32.2' 'transformers==4.48.3' accelerate safetensors
-      - name: Plan real editorial candidates without fabricated snapshots
+      - name: Validate planner and select episode
+        env:
+          EPISODE: ${{ matrix.episode }}
         run: |
+          python scripts/growth_feedback.py --self-test
+          python scripts/growth_plan.py --self-test
           printf '[]' > /tmp/growth-snapshots.json
-          python scripts/growth_plan.py --snapshots /tmp/growth-snapshots.json --candidates scripts/growth_candidates_20261130.json --output /tmp/growth-all.json
-          python -c 'import json; d=json.load(open("/tmp/growth-all.json")); json.dump([e for e in d if e["brand"]=="VICE RADAR"][:1],open("/tmp/growth-render.json","w"),ensure_ascii=False)'
-      - name: Render one VICE RADAR episode for independent QA
+          python scripts/growth_plan.py --snapshots /tmp/growth-snapshots.json --candidates scripts/growth_candidates_20261201.json --output /tmp/growth-all.json
+          python -c 'import json,os; rows=[e for e in json.load(open("/tmp/growth-all.json")) if e["brand"]=="VICE RADAR" and e["id"]==os.environ["EPISODE"]]; assert len(rows)==1; json.dump(rows,open("/tmp/growth-render.json","w"),ensure_ascii=False)'
+      - name: Render review only (no publication)
         env:
           EDITORIAL_QUEUE_PATH: /tmp/growth-render.json
           REQUIRE_GROWTH_DECISION: 'true'
+          NEWS_VOICE: em_alex
+          NEWS_VOICE_SPEED: '1.03'
+          RENDER_OUTPUT_PATH: output-v5
         run: python scripts/render_original_v5.py
+      - name: Technical QA (independent editorial review still required)
+        run: python scripts/v6_media_qa.py output-v5 output-v5/technical-qa.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: vice-radar-v5-quality-review
+          name: ${{ matrix.episode }}-REVIEW
           path: output-v5/
           retention-days: 3
+          if-no-files-found: warn
