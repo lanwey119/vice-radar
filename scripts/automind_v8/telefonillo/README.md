@@ -1,0 +1,11 @@
+# El telefonillo de las tres
+Microficción original de 20 segundos. Los objetos son geometría y materiales propios; el auricular, la puerta y la silueta se mueven en una escena 3D real. No se usaron imágenes, música ni metraje de terceros. Los efectos de llamada y golpes son sintéticos originales. La locución provisional usa DaveFX/Piper, con tratamiento de banda estrecha para la llamada. Hace falta escuchar la mezcla completa antes de autorizar publicación.
+
+1. Con Blender 4.3: `cd scripts/automind_v8/telefonillo` y `blender -b -t 7 -P telefonillo.py -- --hd --fast`. Renderiza 480 fotogramas a 24 fps, 720×1280.
+2. Con Python 3, numpy, piper-tts==1.8.0 y el modelo DaveFX y su configuración instalados: `python voz.py /ruta/es_ES-davefx-medium.onnx`. El texto y los efectos residen en el archivo; revisa tiempos si cambias la voz.
+3. Ejecuta `bash montar.sh` con ffmpeg/libass y DejaVu Sans. El MP4 es de revisión. No existe paso de publicación desde esta carpeta.
+
+## Por qué probarlo
+[Veedio: estudio de microhistorias](https://www.veedio.co/data/story-youtube-shorts) situaba el terror entre los géneros narrativos con mayor mediana de vistas/día en su selección del 3 de diciembre de 2026, 24 Shorts ya destacados, no una referencia de ingresos ni de un canal nuevo. Probamos imagen y audio originales, premisa visual inmediata y peligro revelado tarde. En [ciencia y tecnología](https://www.veedio.co/trending/youtube-shorts/usa/science-and-tech), el 4 de diciembre de 2026 aparecen demostraciones rápidas y comparaciones visuales, como la comparación de una linterna y la Voyager 1; probamos ese tipo de contraste con un hecho distinto, atardeceres de la Tierra y Marte, no con material ajeno. Las muestras no son comparables entre sí en audiencia, duración o geografía. Próximo candidato: prueba técnica o experimento antes/después, solo con resultado propio comprobado. No mezclar todos los nichos a la vez.
+
+Si se aprueba publicar, medir cada prueba a 24 y 72 h, por plataforma: porcentaje que se quedó a mirar, retención y compartidos, cuando estén disponibles. Con una pieza por formato, únicamente generar hipótesis. Registrar tiempo de producción y coste; no estimar ingresos por vistas ajenas.
