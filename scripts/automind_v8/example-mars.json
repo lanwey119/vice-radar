@@ -1,0 +1,88 @@
+{
+  "id": "automind-atardecer-azul-v1",
+  "subject": "MARTE",
+  "title": "¿Por qué el atardecer en Marte puede verse azul?",
+  "source_name": "NASA / JPL",
+  "verified_at": "2026-12-04T13:13:00Z",
+  "expires_at": "2026-12-06T13:13:00Z",
+  "sources": [
+    "https://science.nasa.gov/photojournal/sunset-in-mars-gale-crater/",
+    "https://science.nasa.gov/photojournal/color-variations-in-the-sky-at-sunset/",
+    "https://spaceplace.nasa.gov/blue-sky/en/"
+  ],
+  "scenes": [
+    {
+      "heading": "UN ATARDECER AZUL",
+      "caption": "En el planeta rojo, el atardecer puede verse azul.",
+      "voice": "En el planeta rojo, el atardecer puede verse azul.",
+      "cards": [
+        {
+          "label": "CERCA DEL SOL",
+          "value": "Halo azul",
+          "sky": "mars"
+        }
+      ]
+    },
+    {
+      "heading": "TIERRA CONTRA MARTE",
+      "caption": "En la Tierra solemos ver tonos cálidos. Mira lo que cambia en Marte.",
+      "voice": "En la Tierra solemos ver tonos cálidos. Mira lo que cambia en Marte.",
+      "cards": [
+        {
+          "label": "TIERRA",
+          "value": "Tonos cálidos",
+          "sky": "earth"
+        },
+        {
+          "label": "MARTE",
+          "value": "Azul cerca del Sol",
+          "sky": "mars"
+        }
+      ]
+    },
+    {
+      "heading": "LA PISTA ESTÁ EN EL POLVO",
+      "caption": "El polvo fino de Marte favorece la luz azul en la zona que rodea al Sol.",
+      "voice": "El polvo fino de Marte favorece la luz azul en la zona que rodea al Sol.",
+      "cards": [
+        {
+          "label": "ATMÓSFERA MARCIANA",
+          "value": "Polvo muy fino"
+        },
+        {
+          "label": "JUNTO AL SOL",
+          "value": "Resplandor azul",
+          "sky": "mars"
+        }
+      ]
+    },
+    {
+      "heading": "LO VIO CURIOSITY",
+      "caption": "El róver Curiosity fotografió este efecto en el cráter Gale, en dos mil quince.",
+      "voice": "El róver Cúriositi fotografió este efecto en el cráter Geil, en dos mil quince.",
+      "cards": [
+        {
+          "label": "MARTE · ABRIL 2015",
+          "value": "Cráter Gale",
+          "sky": "mars"
+        },
+        {
+          "label": "FUENTE OFICIAL",
+          "value": "NASA / JPL"
+        }
+      ]
+    },
+    {
+      "heading": "NO TODO EL CIELO",
+      "caption": "Fíjate en el borde del Sol: ahí es donde el azul destaca.",
+      "voice": "Fíjate en el borde del Sol. Ahí es donde el azul destaca.",
+      "cards": [
+        {
+          "label": "LO QUE VERÍAS",
+          "value": "Halo junto al Sol",
+          "sky": "mars"
+        }
+      ]
+    }
+  ]
+}
