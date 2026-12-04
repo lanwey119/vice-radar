@@ -1,0 +1,6 @@
+# Personajes reutilizables de AUTO MIND
+El archivo de personajes es un recurso privado que se entrega por separado. No subir al repositorio público el .blend, la fuente original, el render ni los enlaces privados. Este módulo no usa motores de pago ni publica.
+
+En una escena nueva de Blender, `importar_personajes.append_characters("/ruta/AUTO_MIND_Characters.blend")` incorpora las colecciones editables de Leo y Emma; se puede pasar `names=("Leo",)` para cargar solo uno. También se puede usar **Archivo → Anexar → Collection**. El módulo comprueba colecciones faltantes y duplicados, y no guarda el proyecto. Desde una escena cualquiera, guardar tú mismo una copia con otro nombre.
+
+Biblioteca de producción: conservar un archivo independiente y no abrirlo como escena de episodio. Probar los controles faciales en **Propiedades del objeto → Propiedades personalizadas** del rig y los fotogramas 1, 24 y 48 antes de usarlo. Los drivers sencillos no requieren ejecutar scripts al abrir. Validar que se incluyan el esqueleto, las mallas, los distintos materiales y el gesto/las expresiones después de anexar. El archivo demo privado ya trae ambos personajes importados. Los recursos producidos en esta rama no se publican automáticamente.
