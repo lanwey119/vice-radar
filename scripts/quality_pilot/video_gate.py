@@ -77,6 +77,8 @@ def verify_attestation(doc, digest, series):
 def evaluate(video, mode, series, min_s, max_s, max_black, attestation=None):
     errors, facts = [], {}
     result = {"status": "BLOCK", "mode": mode, "series": series, "technical": facts, "errors": errors}
+    if mode == "final" and "review" in video.stem.casefold():
+        errors.append("a REVIEW file cannot qualify as a final cut")
     try:
         p = read_probe(video)
         streams = p["streams"]
@@ -115,6 +117,16 @@ def evaluate(video, mode, series, min_s, max_s, max_black, attestation=None):
         return result
 
     if mode == "final":
+        revision = video.with_name("revision.json")
+        if revision.is_file():
+            try:
+                saved = json.loads(revision.read_text(encoding="utf-8"))
+                if isinstance(saved, dict) and saved.get("sha256") == digest and saved.get("status") in (
+                    "REVIEW", "REVIEW_ONLY",
+                ):
+                    errors.append("revision.json marks this exact cut as REVIEW")
+            except (OSError, ValueError) as e:
+                errors.append(f"cannot read revision metadata: {e}")
         if not attestation:
             errors.append("final mode requires a dated editorial attestation for this cut")
         else:

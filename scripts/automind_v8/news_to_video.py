@@ -3,10 +3,35 @@
 import argparse, datetime as dt, hashlib, json, math, re, shutil, subprocess as sp
 import tempfile, wave, array, sys
 from pathlib import Path
-from urllib.parse import urlsplit
+from unicodedata import normalize
+from urllib.parse import unquote, urlsplit
 from functools import lru_cache
 
 W,H,FPS=720,1280,24
+
+PAUSED_TOPIC = re.compile(
+    r"\b(?:g[\W_]*t[\W_]*a|grand[\W_]*theft[\W_]*auto)"
+    r"(?:[\W_]*(?:[iv]+|[0-9]+|online)(?:pc|ps[45]|xbox)?)?\b"
+)
+
+
+def contains_paused_topic(value):
+    if isinstance(value, dict):
+        return any(contains_paused_topic(child) for child in value.values())
+    if isinstance(value, list):
+        return any(contains_paused_topic(child) for child in value)
+    if not isinstance(value, str):
+        return False
+    text = normalize("NFKC", unquote(value)).casefold().replace("_", " ")
+    if PAUSED_TOPIC.search(text):
+        return True
+    if text.startswith("https://"):
+        url = urlsplit(text)
+        host = url.hostname or ""
+        return (host == "rockstargames.com" or host.endswith(".rockstargames.com")) and (
+            "vi" in url.path.split("/")
+        )
+    return False
 
 def read_brief(path, now=None):
     now=now or dt.datetime.now(dt.timezone.utc)
@@ -31,6 +56,8 @@ def read_brief(path, now=None):
         p=urlsplit(s)
         return bool(p.scheme=="https" and p.hostname and not p.username and not p.password)
     need(isinstance(d["sources"],list) and 1<=len(d["sources"])<=5 and all(public_url(x) for x in d["sources"]),"Falta una fuente oficial HTTPS.")
+    need(d.get("brand", "AUTO MIND") == "AUTO MIND", "AUTO MIND es la única marca activa en V8.")
+    need(not contains_paused_topic(d), "GTA queda fuera de la producción V8.")
     need(isinstance(d["scenes"],list) and 3<=len(d["scenes"])<=7,"Prepara entre 3 y 7 escenas.")
     for i,s in enumerate(d["scenes"],1):
         need(line(s["heading"],38) and line(s["caption"],90) and line(s["voice"],170),f"Revisa textos de la escena {i}.")
@@ -155,6 +182,10 @@ def main():
     p.add_argument("--check-only",action="store_true")
     args=p.parse_args()
     try:
+        if not args.check_only and args.model and any(
+            "davefx" in path.stem.casefold() for path in (args.model, args.model.resolve())
+        ):
+            raise ValueError("El modelo DaveFX está retirado de la producción AUTO MIND.")
         d=read_brief(args.brief)
         if args.check_only:
             print("Formato y vigencia correctos; no sustituye la verificación editorial.")
@@ -178,11 +209,12 @@ def main():
                 raise ValueError("La exportación no coincide con la prueba de vídeo y audio.")
             sp.run(["ffmpeg","-v","error","-xerror","-i",str(mp4),"-f","null","-"],check=True)
             out.mkdir()
-            shutil.move(mp4,out/"video.mp4")
-            report={"status":"REVIEW_ONLY","title":d["title"],"sources":d["sources"],"verified_at":d["verified_at"],"expires_at":d["expires_at"],"duration_seconds":float(measured["format"]["duration"]),"width":W,"height":H,"sha256":hashlib.sha256((out/"video.mp4").read_bytes()).hexdigest(),"cues":bounds,"missing":["escucha completa","revisión visual","revalidación editorial y permisos antes de publicar"]}
+            review_video = out / "video-REVIEW.mp4"
+            shutil.move(mp4, review_video)
+            report={"status":"REVIEW_ONLY","title":d["title"],"sources":d["sources"],"verified_at":d["verified_at"],"expires_at":d["expires_at"],"duration_seconds":float(measured["format"]["duration"]),"width":W,"height":H,"sha256":hashlib.sha256(review_video.read_bytes()).hexdigest(),"cues":bounds,"missing":["escucha completa","revisión visual","revalidación editorial y permisos antes de publicar"]}
             (out/"revision.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
             (out/"descripcion.txt").write_text(d["title"]+"\n\nFuentes:\n"+"\n".join(d["sources"])+"\n",encoding="utf-8")
-        print(out/"video.mp4")
+        print(review_video)
         return 0
     except (KeyError,TypeError,AttributeError,ValueError,OSError,ImportError,sp.CalledProcessError) as e:
         print(f"No se produjo vídeo: {e}",file=sys.stderr)

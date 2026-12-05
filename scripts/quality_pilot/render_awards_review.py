@@ -9,6 +9,8 @@
 # por ciento y el público, un diez. Puedes votar en la segunda ronda hasta
 # las tres de la madrugada del domingo, hora peninsular española.
 # Do not publish this dated cut after 2026-12-06T02:00:00Z.
+raise SystemExit("Borrador GTA archivado. La producción V8 admite únicamente AUTO MIND.")
+
 from PIL import Image,ImageFont,ImageDraw
 from functools import lru_cache
 import math,subprocess as sp, wave,numpy as np

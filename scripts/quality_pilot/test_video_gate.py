@@ -62,6 +62,27 @@ class GateCLI(unittest.TestCase):
         code, result = self.cli("final", "final", ("--attestation", str(path)))
         self.assertEqual((code, result["status"]), (0, "FINAL_QA_PASS"))
 
+    def test_review_filename_blocked_even_with_matching_checklist(self):
+        shutil.copyfile(self.root / "final.mp4", self.root / "finalReview.mp4")
+        path = self.root / "attestation-review.json"
+        path.write_text(json.dumps(self.final_doc()))
+        code, result = self.cli("finalReview", "final", ("--attestation", str(path)))
+        self.assertEqual((code, result["status"]), (1, "BLOCK"))
+        self.assertIn("a REVIEW file cannot qualify as a final cut", result["errors"])
+
+    def test_legacy_review_manifest_blocks_same_bytes_under_final_name(self):
+        path = self.root / "attestation-legacy.json"
+        decision = self.final_doc()
+        path.write_text(json.dumps(decision))
+        revision = self.root / "revision.json"
+        try:
+            revision.write_text(json.dumps({"status": "REVIEW_ONLY", "sha256": decision["video_sha256"]}))
+            code, result = self.cli("final", "final", ("--attestation", str(path)))
+            self.assertEqual((code, result["status"]), (1, "BLOCK"))
+            self.assertIn("revision.json marks this exact cut as REVIEW", result["errors"])
+        finally:
+            revision.unlink(missing_ok=True)
+
     def test_edited_cut_or_poor_motion_not_accepted(self):
         path = self.root / "wrong.json"
         doc = self.final_doc()

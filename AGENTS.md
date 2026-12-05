@@ -1,5 +1,9 @@
 # VICE RADAR — equipo Codex
 
+## Alcance editorial activo en V8
+
+AUTO MIND es la única marca editorial activa. Excluye GTA y Grand Theft Auto de la selección, el render y la publicación. Conserva los archivos históricos y los nombres y cuentas de destino. Los pilotos permanecen en `REVIEW` hasta que se apruebe el corte exacto y supere el control técnico, perceptual y de derechos.
+
 ## Misión
 Objetivo principal V7: maximizar beneficio neto confirmado por hora de trabajo, elegibilidad y calidad. No hay cuota fija: piloto de 1–3 cortos originales al día si viables y un vídeo largo útil semanal si pasa QA. AUTO MIND prioriza IA útil, creator tools, software y productividad; terror queda como experimento. VICE RADAR prioriza noticias verificadas, guías y tecnología gaming. No rellenar con rumores ni duplicados. El coordinador es el agente principal de Codex; los 110 especialistas están en .codex/agents/.
 

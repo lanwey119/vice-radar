@@ -34,7 +34,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: inputs.rights_qa && !contains(inputs.artifact, 'REVIEW') && !contains(inputs.filename, 'REVIEW')
+    if: github.ref == 'refs/heads/main' && inputs.rights_qa && !contains(inputs.artifact, 'REVIEW') && !contains(inputs.filename, 'REVIEW')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
