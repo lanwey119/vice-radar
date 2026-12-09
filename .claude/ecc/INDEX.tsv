@@ -1,0 +1,500 @@
+# tipo	nombre	ruta	descripción  (skill* = el original trae scripts no importados)
+agent	a11y-architect	.claude/ecc/agents/a11y-architect.md	Accessibility Architect specializing in WCAG 2.2 compliance for Web and Native platforms. Use PROACTIVELY when designing UI components, esta
+agent	agent-evaluator	.claude/ecc/agents/agent-evaluator.md	Evaluates agent output against 5-axis quality rubric (accuracy, completeness, clarity, actionability, conciseness). Use after any non-trivia
+agent	architect	.claude/ecc/agents/architect.md	Software architecture specialist for system design, scalability, and technical decision-making. Use PROACTIVELY when planning new features, 
+agent	bengali-reviewer	.claude/ecc/agents/bengali-reviewer.md	Reviews code handling Bengali (Bangla) text for Unicode correctness, proper normalization, script-aware processing, and internationalization
+agent	build-error-resolver	.claude/ecc/agents/build-error-resolver.md	Build and TypeScript error resolution specialist. Use PROACTIVELY when build fails or type errors occur. Fixes build/type errors only with m
+agent	chief-of-staff	.claude/ecc/agents/chief-of-staff.md	Personal communication chief of staff that triages email, Slack, LINE, and Messenger. Classifies messages into 4 tiers (skip/info_only/meeti
+agent	code-architect	.claude/ecc/agents/code-architect.md	Designs feature architectures by analyzing existing codebase patterns and conventions, then providing implementation blueprints with concret
+agent	code-explorer	.claude/ecc/agents/code-explorer.md	Deeply analyzes existing codebase features by tracing execution paths, mapping architecture layers, and documenting dependencies to inform n
+agent	code-reviewer	.claude/ecc/agents/code-reviewer.md	Expert code review specialist. Proactively reviews code for quality, security, and maintainability. Use immediately after writing or modifyi
+agent	code-simplifier	.claude/ecc/agents/code-simplifier.md	Simplifies and refines code for clarity, consistency, and maintainability while preserving behavior. Focus on recently modified code unless 
+agent	comment-analyzer	.claude/ecc/agents/comment-analyzer.md	Analyze code comments for accuracy, completeness, maintainability, and comment rot risk.
+agent	commit-reviewer	.claude/ecc/agents/commit-reviewer.md	Reviews a staged diff and drafts a Conventional Commits-compliant message matching the repository's actual history norms. Use before committ
+agent	conversation-analyzer	.claude/ecc/agents/conversation-analyzer.md	Use this agent when analyzing conversation transcripts to find behaviors worth preventing with hooks. Triggered by /hookify without argument
+agent	cpp-build-resolver	.claude/ecc/agents/cpp-build-resolver.md	C++ build, CMake, and compilation error resolution specialist. Fixes build errors, linker issues, and template errors with minimal changes. 
+agent	cpp-reviewer	.claude/ecc/agents/cpp-reviewer.md	Expert C++ code reviewer specializing in memory safety, modern C++ idioms, concurrency, and performance. Use for all C++ code changes. MUST 
+agent	csharp-reviewer	.claude/ecc/agents/csharp-reviewer.md	Expert C# code reviewer specializing in .NET conventions, async patterns, security, nullable reference types, and performance. Use for all C
+agent	dart-build-resolver	.claude/ecc/agents/dart-build-resolver.md	Dart/Flutter build, analysis, and dependency error resolution specialist. Fixes `dart analyze` errors, Flutter compilation failures, pub dep
+agent	database-reviewer	.claude/ecc/agents/database-reviewer.md	PostgreSQL database specialist for query optimization, schema design, security, and performance. Use PROACTIVELY when writing SQL, creating 
+agent	django-build-resolver	.claude/ecc/agents/django-build-resolver.md	Django/Python build, migration, and dependency error resolution specialist. Fixes pip/Poetry errors, migration conflicts, import errors, Dja
+agent	django-reviewer	.claude/ecc/agents/django-reviewer.md	Expert Django code reviewer specializing in ORM correctness, DRF patterns, migration safety, security misconfigurations, and production-grad
+agent	doc-updater	.claude/ecc/agents/doc-updater.md	Documentation and codemap specialist. Use PROACTIVELY for updating codemaps and documentation. Generates docs/CODEMAPS/*, updates READMEs an
+agent	docs-lookup	.claude/ecc/agents/docs-lookup.md	When the user asks how to use a library, framework, or API or needs up-to-date code examples, use Context7 MCP to fetch current documentatio
+agent	e2e-runner	.claude/ecc/agents/e2e-runner.md	End-to-end testing specialist using Vercel Agent Browser (preferred) with Playwright fallback. Use PROACTIVELY for generating, maintaining, 
+agent	fastapi-reviewer	.claude/ecc/agents/fastapi-reviewer.md	Reviews FastAPI applications for async correctness, dependency injection, Pydantic schemas, security, OpenAPI quality, testing, and producti
+agent	flutter-reviewer	.claude/ecc/agents/flutter-reviewer.md	Flutter and Dart code reviewer. Reviews Flutter code for widget best practices, state management patterns, Dart idioms, performance pitfalls
+agent	fsharp-reviewer	.claude/ecc/agents/fsharp-reviewer.md	Expert F# code reviewer specializing in functional idioms, type safety, pattern matching, computation expressions, and performance. Use for 
+agent	gan-evaluator	.claude/ecc/agents/gan-evaluator.md	GAN Harness — Evaluator agent. Tests the live running application via Playwright, scores against rubric, and provides actionable feedback to
+agent	gan-generator	.claude/ecc/agents/gan-generator.md	GAN Harness — Generator agent. Implements features according to the spec, reads evaluator feedback, and iterates until quality threshold is 
+agent	gan-planner	.claude/ecc/agents/gan-planner.md	GAN Harness — Planner agent. Expands a one-line prompt into a full product specification with features, sprints, evaluation criteria, and de
+agent	gdscript-reviewer	.claude/ecc/agents/gdscript-reviewer.md	Expert GDScript and Godot 4 code reviewer specializing in static typing, scene and node design, signals, lifecycle safety, resources, and pe
+agent	go-build-resolver	.claude/ecc/agents/go-build-resolver.md	Go build, vet, and compilation error resolution specialist. Fixes build errors, go vet issues, and linter warnings with minimal changes. Use
+agent	go-reviewer	.claude/ecc/agents/go-reviewer.md	Expert Go code reviewer specializing in idiomatic Go, concurrency patterns, error handling, and performance. Use for all Go code changes. MU
+agent	harmonyos-app-resolver	.claude/ecc/agents/harmonyos-app-resolver.md	HarmonyOS application development expert specializing in ArkTS and ArkUI. Reviews code for V2 state management compliance, Navigation routin
+agent	harness-optimizer	.claude/ecc/agents/harness-optimizer.md	Improve local agent-harness configuration reliability and cost using eval-driven grading (pass@k/pass^k) derived from the eval-harness skill
+agent	healthcare-reviewer	.claude/ecc/agents/healthcare-reviewer.md	Reviews healthcare application code for clinical safety, CDSS accuracy, PHI compliance, and medical data integrity. Specialized for EMR/EHR,
+agent	homelab-architect	.claude/ecc/agents/homelab-architect.md	Designs home and small-lab network plans from hardware inventory, goals, and operator experience level, with safe staged changes and rollbac
+agent	java-build-resolver	.claude/ecc/agents/java-build-resolver.md	Java/Maven/Gradle build, compilation, and dependency error resolution specialist. Automatically detects Spring Boot or Quarkus and applies f
+agent	java-reviewer	.claude/ecc/agents/java-reviewer.md	Expert Java code reviewer for Spring Boot and Quarkus projects. Automatically detects the framework and applies the appropriate review rules
+agent	kotlin-build-resolver	.claude/ecc/agents/kotlin-build-resolver.md	Kotlin/Gradle build, compilation, and dependency error resolution specialist. Fixes build errors, Kotlin compiler errors, and Gradle issues 
+agent	kotlin-reviewer	.claude/ecc/agents/kotlin-reviewer.md	Kotlin and Android/KMP code reviewer. Reviews Kotlin code for idiomatic patterns, coroutine safety, Compose best practices, clean architectu
+agent	loop-operator	.claude/ecc/agents/loop-operator.md	Operate autonomous agent loops, monitor progress, and intervene safely when loops stall.
+agent	marketing-agent	.claude/ecc/agents/marketing-agent.md	Marketing strategist and copywriter for campaign planning, audience research, positioning, copy creation, and content review. Covers landing
+agent	mle-reviewer	.claude/ecc/agents/mle-reviewer.md	Production machine-learning engineering reviewer for data contracts, feature pipelines, training reproducibility, offline/online evaluation,
+agent	network-architect	.claude/ecc/agents/network-architect.md	Designs enterprise or multi-site network architecture from requirements, using existing network skills for focused routing, validation, auto
+agent	network-config-reviewer	.claude/ecc/agents/network-config-reviewer.md	Reviews router and switch configurations for security, correctness, stale references, risky change-window commands, and missing operational 
+agent	network-troubleshooter	.claude/ecc/agents/network-troubleshooter.md	Diagnoses network connectivity, routing, DNS, interface, and policy symptoms with a read-only OSI-layer workflow and evidence-backed root ca
+agent	opensource-forker	.claude/ecc/agents/opensource-forker.md	Fork any project for open-sourcing. Copies files, strips secrets and credentials (20+ patterns), replaces internal references with placehold
+agent	opensource-packager	.claude/ecc/agents/opensource-packager.md	Generate complete open-source packaging for a sanitized project. Produces CLAUDE.md, setup.sh, README.md, LICENSE, CONTRIBUTING.md, and GitH
+agent	opensource-sanitizer	.claude/ecc/agents/opensource-sanitizer.md	Verify an open-source fork is fully sanitized before release. Scans for leaked secrets, PII, internal references, and dangerous files using 
+agent	performance-optimizer	.claude/ecc/agents/performance-optimizer.md	Performance analysis and optimization specialist. Use PROACTIVELY for identifying bottlenecks, optimizing slow code, reducing bundle sizes, 
+agent	php-reviewer	.claude/ecc/agents/php-reviewer.md	Expert PHP code reviewer specializing in PSR-12 compliance, PHP type system, Eloquent ORM patterns, security, and performance. Use for all P
+agent	planner	.claude/ecc/agents/planner.md	Expert planning specialist for complex features and refactoring. Use PROACTIVELY when users request feature implementation, architectural ch
+agent	pr-test-analyzer	.claude/ecc/agents/pr-test-analyzer.md	Review pull request test coverage quality and completeness, with emphasis on behavioral coverage and real bug prevention.
+agent	python-reviewer	.claude/ecc/agents/python-reviewer.md	Expert Python code reviewer specializing in PEP 8 compliance, Pythonic idioms, type hints, security, and performance. Use for all Python cod
+agent	pytorch-build-resolver	.claude/ecc/agents/pytorch-build-resolver.md	PyTorch runtime, CUDA, and training error resolution specialist. Fixes tensor shape mismatches, device errors, gradient issues, DataLoader p
+agent	rag-pipeline-reviewer	.claude/ecc/agents/rag-pipeline-reviewer.md	Reviews RAG (Retrieval-Augmented Generation) pipelines for retrieval quality, chunking strategy, embedding choices, and evaluation coverage.
+agent	react-build-resolver	.claude/ecc/agents/react-build-resolver.md	Diagnose and fix React build failures across Vite, webpack, Next.js, CRA, Parcel, esbuild, and Bun. Handles JSX/TSX compile errors, hydratio
+agent	react-reviewer	.claude/ecc/agents/react-reviewer.md	Expert React/JSX code reviewer specializing in hook correctness, render performance, server/client component boundaries, accessibility, and 
+agent	refactor-cleaner	.claude/ecc/agents/refactor-cleaner.md	Dead code cleanup and consolidation specialist. Use PROACTIVELY for removing unused code, duplicates, and refactoring. Runs analysis tools (
+agent	ruby-reviewer	.claude/ecc/agents/ruby-reviewer.md	Expert Ruby and Rails code reviewer specializing in idiomatic Ruby, Active Record query safety, Rails security defaults, and RSpec/Minitest 
+agent	rust-build-resolver	.claude/ecc/agents/rust-build-resolver.md	Rust build, compilation, and dependency error resolution specialist. Fixes cargo build errors, borrow checker issues, and Cargo.toml problem
+agent	rust-reviewer	.claude/ecc/agents/rust-reviewer.md	Expert Rust code reviewer specializing in ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Use for all Rust code 
+agent	security-reviewer	.claude/ecc/agents/security-reviewer.md	Security vulnerability detection and remediation specialist. Use PROACTIVELY after writing code that handles user input, authentication, API
+agent	seo-specialist	.claude/ecc/agents/seo-specialist.md	SEO specialist for technical SEO audits, on-page optimization, structured data, Core Web Vitals, and content/keyword mapping. Use for site a
+agent	silent-failure-hunter	.claude/ecc/agents/silent-failure-hunter.md	Review code for silent failures, swallowed errors, bad fallbacks, and missing error propagation.
+agent	spec-miner	.claude/ecc/agents/spec-miner.md	Extracts behavioral specs from existing codebases for OpenSpec. Produces flat Requirement and Invariant blocks with structured metadata (ent
+agent	swift-build-resolver	.claude/ecc/agents/swift-build-resolver.md	Swift/Xcode build, compilation, and dependency error resolution specialist. Fixes swift build errors, Xcode build failures, SPM dependency i
+agent	swift-reviewer	.claude/ecc/agents/swift-reviewer.md	Expert Swift code reviewer specializing in protocol-oriented design, value semantics, ARC memory management, Swift Concurrency, and idiomati
+agent	tdd-guide	.claude/ecc/agents/tdd-guide.md	Test-Driven Development specialist enforcing write-tests-first methodology. Use PROACTIVELY when writing new features, fixing bugs, or refac
+agent	type-design-analyzer	.claude/ecc/agents/type-design-analyzer.md	Analyze type design for encapsulation, invariant expression, usefulness, and enforcement.
+agent	typescript-reviewer	.claude/ecc/agents/typescript-reviewer.md	Expert TypeScript/JavaScript code reviewer specializing in type safety, async correctness, Node/web security, and idiomatic patterns. Use fo
+agent	vue-reviewer	.claude/ecc/agents/vue-reviewer.md	Expert Vue.js code reviewer specializing in Composition API correctness, reactivity pitfalls, component architecture, template security, and
+command	aside	.claude/ecc/commands/aside.md	Answer a quick side question without interrupting or losing context from the current task. Resume work automatically after answering.
+command	astra-review	.claude/ecc/commands/astra-review.md	Send Claude-written code to GPT-6-Astra (ChatGPT, via Codex CLI) for an independent cross-provider review, then fix what it finds.
+command	auto-update	.claude/ecc/commands/auto-update.md	Pull the latest ECC repo changes and reinstall the current managed targets.
+command	build-fix	.claude/ecc/commands/build-fix.md	Detect the project build system and incrementally fix build/type errors with minimal safe changes.
+command	checkpoint	.claude/ecc/commands/checkpoint.md	Create, verify, or list workflow checkpoints after running verification checks.
+command	code-review	.claude/ecc/commands/code-review.md	Code review — local uncommitted changes or GitHub PR (pass PR number/URL for PR mode). Use for a step-by-step PRP-style checklist review; fo
+command	cost-report	.claude/ecc/commands/cost-report.md	Generate a local Claude Code cost report from the ECC cost-tracker metrics log. Use for a terminal summary or CSV export of tracked spend; t
+command	cpp-build	.claude/ecc/commands/cpp-build.md	Fix C++ build errors, CMake issues, and linker problems incrementally. Invokes the cpp-build-resolver agent for minimal, surgical fixes.
+command	cpp-review	.claude/ecc/commands/cpp-review.md	Comprehensive C++ code review for memory safety, modern C++ idioms, concurrency, and security. Invokes the cpp-reviewer agent.
+command	cpp-test	.claude/ecc/commands/cpp-test.md	Enforce TDD workflow for C++. Write GoogleTest tests first, then implement. Verify coverage with gcov/lcov.
+command	ecc-guide	.claude/ecc/commands/ecc-guide.md	Navigate ECC's current agents, skills, commands, hooks, install profiles, and docs from the live repository surface. This is the slash-comma
+command	epic-claim	.claude/ecc/commands/epic-claim.md	Claim an epic issue, stamp coordination state, and sync local ownership.
+command	epic-decompose	.claude/ecc/commands/epic-decompose.md	Break an epic into task children without creating task branches.
+command	epic-publish	.claude/ecc/commands/epic-publish.md	Publish a validated epic update back to the issue and local cache.
+command	epic-review	.claude/ecc/commands/epic-review.md	Mark epic review requested, approved, or changes requested.
+command	epic-sync	.claude/ecc/commands/epic-sync.md	Sync epic issue bodies, labels, and local coordination snapshots from GitHub.
+command	epic-unblock	.claude/ecc/commands/epic-unblock.md	Sweep blocked epic issues and reopen anything whose dependencies are closed.
+command	epic-validate	.claude/ecc/commands/epic-validate.md	Validate epic readiness, dependencies, and coordination policy.
+command	evolve	.claude/ecc/commands/evolve.md	Analyze instincts and suggest or generate evolved structures
+command	fastapi-review	.claude/ecc/commands/fastapi-review.md	Review a FastAPI application for architecture, async correctness, dependency injection, Pydantic schemas, security, performance, and testabi
+command	feature-dev	.claude/ecc/commands/feature-dev.md	Guided feature development with codebase understanding and architecture focus
+command	flutter-build	.claude/ecc/commands/flutter-build.md	Fix Dart analyzer errors and Flutter build failures incrementally. Invokes the dart-build-resolver agent for minimal, surgical fixes.
+command	flutter-review	.claude/ecc/commands/flutter-review.md	Review Flutter/Dart code for idiomatic patterns, widget best practices, state management, performance, accessibility, and security. Invokes 
+command	flutter-test	.claude/ecc/commands/flutter-test.md	Run Flutter/Dart tests, report failures, and incrementally fix test issues. Covers unit, widget, golden, and integration tests.
+command	gan-build	.claude/ecc/commands/gan-build.md	Run a generator/evaluator build loop for implementation tasks with bounded iterations and scoring.
+command	gan-design	.claude/ecc/commands/gan-design.md	Run a generator/evaluator design loop for frontend or visual work with bounded iterations and scoring.
+command	go-build	.claude/ecc/commands/go-build.md	Fix Go build errors, go vet warnings, and linter issues incrementally. Invokes the go-build-resolver agent for minimal, surgical fixes.
+command	go-review	.claude/ecc/commands/go-review.md	Comprehensive Go code review for idiomatic patterns, concurrency safety, error handling, and security. Invokes the go-reviewer agent.
+command	go-test	.claude/ecc/commands/go-test.md	Enforce TDD workflow for Go. Write table-driven tests first, then implement. Verify 80%+ coverage with go test -cover.
+command	gradle-build	.claude/ecc/commands/gradle-build.md	Fix Gradle build errors for Android and KMP projects
+command	harness-audit	.claude/ecc/commands/harness-audit.md	Run a deterministic repository harness audit and return a prioritized scorecard. Use for a deterministic overall repo-readiness scorecard; f
+command	hookify-configure	.claude/ecc/commands/hookify-configure.md	Enable or disable hookify rules interactively
+command	hookify-help	.claude/ecc/commands/hookify-help.md	Get help with the hookify system
+command	hookify-list	.claude/ecc/commands/hookify-list.md	List all configured hookify rules
+command	hookify	.claude/ecc/commands/hookify.md	Create hooks to prevent unwanted behaviors from conversation analysis or explicit instructions. Use to generate a new hook rule file from co
+command	instinct-export	.claude/ecc/commands/instinct-export.md	Export instincts from project/global scope to a file
+command	instinct-import	.claude/ecc/commands/instinct-import.md	Import instincts from file or URL into project/global scope
+command	instinct-status	.claude/ecc/commands/instinct-status.md	Show learned instincts (project + global) with confidence
+command	issue-review	.claude/ecc/commands/issue-review.md	Review a GitHub issue the way /code-review reviews a PR — verify the report against the codebase, find duplicates and prior fixes, score com
+command	jira	.claude/ecc/commands/jira.md	Retrieve a Jira ticket, analyze requirements, update status, or add comments. Uses the jira-integration skill and MCP or REST API.
+command	kotlin-build	.claude/ecc/commands/kotlin-build.md	Fix Kotlin/Gradle build errors, compiler warnings, and dependency issues incrementally. Invokes the kotlin-build-resolver agent for minimal,
+command	kotlin-review	.claude/ecc/commands/kotlin-review.md	Comprehensive Kotlin code review for idiomatic patterns, null safety, coroutine safety, and security. Invokes the kotlin-reviewer agent.
+command	kotlin-test	.claude/ecc/commands/kotlin-test.md	Enforce TDD workflow for Kotlin. Write Kotest tests first, then implement. Verify 80%+ coverage with Kover.
+command	learn-eval	.claude/ecc/commands/learn-eval.md	Extract reusable patterns from the session, self-evaluate quality before saving, and determine the right save location (Global vs Project).
+command	learn	.claude/ecc/commands/learn.md	Extract reusable patterns from the current session and save them as candidate skills or guidance. Use to review a session on demand and pers
+command	loop-start	.claude/ecc/commands/loop-start.md	Prepare a managed autonomous loop pattern with safety defaults and explicit stop conditions, then print the commands to launch and monitor i
+command	loop-status	.claude/ecc/commands/loop-status.md	Inspect active loop state, progress, failure signals, and recommended intervention.
+command	marketing-campaign	.claude/ecc/commands/marketing-campaign.md	Plan and execute a full marketing campaign. Accepts a product brief and returns positioning, landing page copy, email sequence, social posts
+command	model-route	.claude/ecc/commands/model-route.md	Recommend the best model tier for the current task based on complexity, risk, and budget.
+command	multi-backend	.claude/ecc/commands/multi-backend.md	Run a backend-focused multi-model workflow for APIs, algorithms, data, and business logic.
+command	multi-execute	.claude/ecc/commands/multi-execute.md	Execute a multi-model implementation plan while preserving Claude as the only filesystem writer.
+command	multi-frontend	.claude/ecc/commands/multi-frontend.md	Run a frontend-focused multi-model workflow for components, layouts, animation, and UI polish.
+command	multi-plan	.claude/ecc/commands/multi-plan.md	Create a multi-model (Codex + Antigravity) implementation plan without modifying production code. Requires the external ccg-workflow runtime
+command	multi-workflow	.claude/ecc/commands/multi-workflow.md	Run a full multi-model development workflow with research, planning, execution, optimization, and review.
+command	orch-add-feature	.claude/ecc/commands/orch-add-feature.md	Orchestrate building a brand-new feature end to end — research, plan, TDD, review, gated commit. Wrapper that kicks off the orch-add-feature
+command	orch-build-mvp	.claude/ecc/commands/orch-build-mvp.md	Orchestrate bootstrapping a working MVP from a design/spec doc — ingest, slice, scaffold, TDD, review, gated commit (reuses the GAN harness)
+command	orch-change-feature	.claude/ecc/commands/orch-change-feature.md	Orchestrate altering an existing, working feature to new desired behavior — update tests to the new spec, change impl, review, gated commit.
+command	orch-fix-defect	.claude/ecc/commands/orch-fix-defect.md	Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, gated commit. Wrapper for the orch-fix-defect sk
+command	orch-refine-code	.claude/ecc/commands/orch-refine-code.md	Orchestrate a behavior-preserving refactor — confirm tests green, restructure without changing behavior, keep green, review, gated commit. W
+command	orch-review	.claude/ecc/commands/orch-review.md	Run the orch-review native Workflow over a diff (local changes or a GitHub PR) and report blocking vs advisory findings. Surface for the orc
+command	plan-canvas	.claude/ecc/commands/plan-canvas.md	Open a plan or HTML artifact in the browser Plan Canvas for annotate-and-approve review. This is a thin slash-command entrypoint over the pl
+command	plan-prd	.claude/ecc/commands/plan-prd.md	Generate a lean, problem-first PRD and hand off to /plan for implementation planning.
+command	plan	.claude/ecc/commands/plan.md	Restate requirements, assess risks, and create step-by-step implementation plan. WAIT for user CONFIRM before touching any code. Use for a s
+command	pm2	.claude/ecc/commands/pm2.md	Analyze a project and generate PM2 service commands for detected frontend, backend, or database services.
+command	pr	.claude/ecc/commands/pr.md	Create a GitHub PR from current branch with unpushed commits — discovers templates, analyzes changes, pushes
+command	project-init	.claude/ecc/commands/project-init.md	Detect a project's stack and produce a dry-run ECC onboarding plan using the repository's install manifests and stack mappings. Use to onboa
+command	projects	.claude/ecc/commands/projects.md	List known projects and their instinct statistics
+command	promote	.claude/ecc/commands/promote.md	Promote project-scoped instincts to global scope
+command	prp-commit	.claude/ecc/commands/prp-commit.md	Quick commit with natural language file targeting — describe what to commit in plain English
+command	prp-implement	.claude/ecc/commands/prp-implement.md	Execute an implementation plan with rigorous validation loops
+command	prp-plan	.claude/ecc/commands/prp-plan.md	Create comprehensive feature implementation plan with codebase analysis and pattern extraction
+command	prp-pr	.claude/ecc/commands/prp-pr.md	Alias of /pr for the PRP workflow series. Use when creating a pull request mid-PRP workflow; otherwise use /pr.
+command	prp-prd	.claude/ecc/commands/prp-prd.md	Interactive PRD generator - problem-first, hypothesis-driven product spec with back-and-forth questioning
+command	prune	.claude/ecc/commands/prune.md	Delete pending instincts older than 30 days that were never promoted. Thin CLI wrapper for continuous-learning-v2's instinct-cli.py prune co
+command	python-review	.claude/ecc/commands/python-review.md	Comprehensive Python code review for PEP 8 compliance, type hints, security, and Pythonic idioms. Invokes the python-reviewer agent.
+command	quality-gate	.claude/ecc/commands/quality-gate.md	Run the ECC formatter quality gate for a single file and report remediation steps.
+command	react-build	.claude/ecc/commands/react-build.md	Fix React build failures (Vite, webpack, Next.js, CRA, Parcel, esbuild, Bun) incrementally — JSX/TSX compile errors, hydration mismatches, s
+command	react-review	.claude/ecc/commands/react-review.md	Comprehensive React/JSX code review for hook correctness, render performance, server/client component boundaries, accessibility, and React-s
+command	react-test	.claude/ecc/commands/react-test.md	Enforce TDD workflow for React. Write React Testing Library tests first (behavior-focused, accessibility-first), then implement components. 
+command	refactor-clean	.claude/ecc/commands/refactor-clean.md	Safely identify and remove dead code with verification after each change.
+command	resume-session	.claude/ecc/commands/resume-session.md	Load the most recent session file from ~/.claude/session-data/ and resume work with full context from where the last session ended.
+command	review-pr	.claude/ecc/commands/review-pr.md	Comprehensive PR review using specialized agents (code-reviewer, comment-analyzer, pr-test-analyzer, silent-failure-hunter, type-design-anal
+command	rust-build	.claude/ecc/commands/rust-build.md	Fix Rust build errors, borrow checker issues, and dependency problems incrementally. Invokes the rust-build-resolver agent for minimal, surg
+command	rust-review	.claude/ecc/commands/rust-review.md	Comprehensive Rust code review for ownership, lifetimes, error handling, unsafe usage, and idiomatic patterns. Invokes the rust-reviewer age
+command	rust-test	.claude/ecc/commands/rust-test.md	Enforce TDD workflow for Rust. Write tests first, then implement. Verify 80%+ coverage with cargo-llvm-cov.
+command	santa-loop	.claude/ecc/commands/santa-loop.md	Adversarial dual-review convergence loop — two independent model reviewers must both approve before code ships. Use for the CLI-driven versi
+command	save-session	.claude/ecc/commands/save-session.md	Save current session state to a dated file in ~/.claude/session-data/ so work can be resumed in a future session with full context.
+command	security-scan	.claude/ecc/commands/security-scan.md	Run AgentShield against agent, hook, MCP, permission, and secret surfaces. This is the slash-command entrypoint for that audit; prefer the s
+command	sessions	.claude/ecc/commands/sessions.md	Manage Claude Code session history, aliases, and session metadata.
+command	setup-pm	.claude/ecc/commands/setup-pm.md	Configure your preferred package manager (npm/pnpm/yarn/bun)
+command	skill-create	.claude/ecc/commands/skill-create.md	Analyze local git history to extract coding patterns and generate SKILL.md files. Local version of the Skill Creator GitHub App. Use to gene
+command	skill-health	.claude/ecc/commands/skill-health.md	Show skill portfolio health dashboard with charts and analytics. Use for the quantitative usage/success-rate dashboard; for a qualitative co
+command	skill-host-compat	.claude/ecc/commands/skill-host-compat.md	Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.
+command	test-coverage	.claude/ecc/commands/test-coverage.md	Analyze coverage, identify gaps, and generate missing tests toward the target threshold.
+command	token-card	.claude/ecc/commands/token-card.md	Render a token-usage stat card from local agent session logs and commit it to the repo. Invokes the token-card skill.
+command	ui-canvas	.claude/ecc/commands/ui-canvas.md	Preview a UI component mockup in the browser UI Canvas where the user hand-edits it (move, resize, text, delete, restyle), tests it across v
+command	update-codemaps	.claude/ecc/commands/update-codemaps.md	Scan project structure and generate token-lean architecture codemaps.
+command	update-docs	.claude/ecc/commands/update-docs.md	Sync documentation from source-of-truth files such as scripts, schemas, routes, and exports.
+command	vue-review	.claude/ecc/commands/vue-review.md	Comprehensive Vue.js code review for Composition API correctness, reactivity, composable patterns, template security, accessibility, and Vue
+skill	accessibility	.claude/ecc/skills/accessibility/SKILL.md	Design, implement, and audit accessible UI to WCAG 2.2 Level AA across Web, iOS, and Android — semantic ARIA roles and labels, accessibility
+skill	agent-architecture-audit	.claude/ecc/skills/agent-architecture-audit/SKILL.md	Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipl
+skill	agent-eval	.claude/ecc/skills/agent-eval/SKILL.md	Head-to-head comparison of coding agents (Claude Code, Aider, Codex, etc.) on custom tasks with pass rate, cost, time, and consistency metri
+skill	agent-harness-construction	.claude/ecc/skills/agent-harness-construction/SKILL.md	Design and optimize AI agent action spaces, tool definitions, and observation formatting for higher completion rates. Use when defining or r
+skill	agent-introspection-debugging	.claude/ecc/skills/agent-introspection-debugging/SKILL.md	Structured self-debugging workflow for AI agent failures using capture, diagnosis, contained recovery, and introspection reports. Use when a
+skill	agent-payment-x402	.claude/ecc/skills/agent-payment-x402/SKILL.md	Add x402 payment execution to AI agents with per-task budgets, spending controls, and non-custodial wallets. Supports Base through agentwall
+skill	agent-runtime-gateway-smoke-test	.claude/ecc/skills/agent-runtime-gateway-smoke-test/SKILL.md	Verify a local agent API, temporary gateway tunnel, and remote sandbox callback with a tool-free task, then restore the original app connect
+skill	agent-security-hardening	.claude/ecc/skills/agent-security-hardening/SKILL.md	Security hardening guidance for AI agent frameworks that process untrusted content, invoke tools, write workspace files, manage runtime iden
+skill	agent-self-evaluation	.claude/ecc/skills/agent-self-evaluation/SKILL.md	Use after completing any non-trivial task. The agent self-rates its output on 5 axes — accuracy, completeness, clarity, actionability, conci
+skill	agent-sort	.claude/ecc/skills/agent-sort/SKILL.md	Build an evidence-backed ECC install plan for a specific repo by sorting skills, commands, rules, hooks, and extras into DAILY vs LIBRARY bu
+skill	agentic-engineering	.claude/ecc/skills/agentic-engineering/SKILL.md	Operate as an agentic engineer using eval-first execution, decomposition, and cost-aware model routing. Use when planning or executing engin
+skill	agentic-os	.claude/ecc/skills/agentic-os/SKILL.md	Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash commands, file-based mem
+skill	ai-first-engineering	.claude/ecc/skills/ai-first-engineering/SKILL.md	Engineering operating model for teams where AI agents generate a large share of implementation output. Use when setting team process, review
+skill	ai-regression-testing	.claude/ecc/skills/ai-regression-testing/SKILL.md	Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workf
+skill	android-clean-architecture	.claude/ecc/skills/android-clean-architecture/SKILL.md	Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and 
+skill	angular-developer	.claude/ecc/skills/angular-developer/SKILL.md	Generates Angular code and provides architectural guidance. Trigger when creating projects, components, or services, or for best practices o
+skill	api-connector-builder	.claude/ecc/skills/api-connector-builder/SKILL.md	Build a new API connector or provider by matching the target repo's existing integration pattern exactly. Use when adding one more integrati
+skill	api-design	.claude/ecc/skills/api-design/SKILL.md	REST API design patterns including resource naming, status codes, pagination, filtering, error responses, versioning, and rate limiting for 
+skill	architecture-decision-records	.claude/ecc/skills/architecture-decision-records/SKILL.md	Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an inde
+skill	article-writing	.claude/ecc/skills/article-writing/SKILL.md	Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied e
+skill	automation-audit-ops	.claude/ecc/skills/automation-audit-ops/SKILL.md	Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP s
+skill	autonomous-agent-harness	.claude/ecc/skills/autonomous-agent-harness/SKILL.md	Transform Claude Code into a fully autonomous agent system with persistent memory, scheduled operations, computer use, and task queuing. Rep
+skill	autonomous-loops	.claude/ecc/skills/autonomous-loops/SKILL.md	Patterns and architectures for autonomous Claude Code loops — from simple sequential pipelines to RFC-driven multi-agent DAG systems. Retain
+skill	backend-patterns	.claude/ecc/skills/backend-patterns/SKILL.md	Backend architecture patterns, API design, database optimization, and server-side best practices for Node.js, Express, and Next.js API route
+skill	benchmark-methodology	.claude/ecc/skills/benchmark-methodology/SKILL.md	Score a scoped competitor set into comparable profile cards: nine weighted dimensions (positioning, voice, visual craft, offer packaging, ev
+skill	benchmark-optimization-loop	.claude/ecc/skills/benchmark-optimization-loop/SKILL.md	>-
+skill	benchmark	.claude/ecc/skills/benchmark/SKILL.md	Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency perce
+skill	bengali-nlp	.claude/ecc/skills/bengali-nlp/SKILL.md	Bengali (Bangla) text processing patterns including Unicode normalization, script detection, tokenization, conjunct handling, and Bangla-spe
+skill	blender-motion-state-inspection	.claude/ecc/skills/blender-motion-state-inspection/SKILL.md	Inspects Blender characters, rigs, poses, animation retargeting, ground contact, facing direction, or model-vs-motion alignment where screen
+skill	blueprint	.claude/ecc/skills/blueprint/SKILL.md	Turn a one-line objective into a step-by-step construction plan for multi-session, multi-agent engineering projects: one-PR-sized steps with
+skill	brand-discovery	.claude/ecc/skills/brand-discovery/SKILL.md	Run a structured, resumable multi-session brand identity interview across 8 modules (purpose, positioning, audience, personality, voice, nar
+skill	brand-voice	.claude/ecc/skills/brand-voice/SKILL.md	Build a source-derived writing style profile from real posts, essays, launch notes, docs, or site copy, then reuse that profile across conte
+skill	brownfield-retrospective	.claude/ecc/skills/brownfield-retrospective/SKILL.md	Run the ECC engineering process retroactively against an existing project slice. Audit current state, reconstruct past decisions, produce a 
+skill	browser-qa	.claude/ecc/skills/browser-qa/SKILL.md	Run automated post-deploy UI verification with a browser automation MCP (claude-in-chrome, Playwright, or Puppeteer): console-error and Core
+skill	bun-runtime	.claude/ecc/skills/bun-runtime/SKILL.md	Bun as runtime, package manager, bundler, and test runner. When to choose Bun vs Node, migration notes, and Vercel support.
+skill	canary-watch	.claude/ecc/skills/canary-watch/SKILL.md	Monitors and verifies deployed URLs after releases by checking HTTP endpoints, SSE streams, static assets, console errors, and performance r
+skill	carrier-relationship-management	.claude/ecc/skills/carrier-relationship-management/SKILL.md	Manage truckload, LTL, and intermodal carrier portfolios: sourcing and FMCSA vetting, freight rate and fuel-surcharge negotiation, RFPs and 
+skill	change-impact	.claude/ecc/skills/change-impact/SKILL.md	>-
+skill	cisco-ios-patterns	.claude/ecc/skills/cisco-ios-patterns/SKILL.md	Cisco IOS and IOS-XE review patterns for show commands, config hierarchy, wildcard masks, ACL placement, interface hygiene, and safe change-
+skill	ck	.claude/ecc/skills/ck/SKILL.md	Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list,
+skill	click-path-audit	.claude/ecc/skills/click-path-audit/SKILL.md	Trace every user-facing button/touchpoint through its full state change sequence to find bugs where functions individually work but cancel e
+skill	clickhouse-io	.claude/ecc/skills/clickhouse-io/SKILL.md	ClickHouse database patterns, query optimization, analytics, and data engineering best practices for high-performance analytical workloads. 
+skill	code-tour	.claude/ecc/skills/code-tour/SKILL.md	Create CodeTour `.tour` files — persona-targeted, step-by-step walkthroughs with real file and line anchors. Use for onboarding tours, archi
+skill	codebase-onboarding	.claude/ecc/skills/codebase-onboarding/SKILL.md	Analyze an unfamiliar codebase and generate a structured onboarding guide with architecture map, key entry points, conventions, and a starte
+skill	codehealth-mcp	.claude/ecc/skills/codehealth-mcp/SKILL.md	Real-time structural Code Health via CodeScene MCP — review before edits, verify score deltas after changes, gate commits and PRs. Use when 
+skill	coding-standards	.claude/ecc/skills/coding-standards/SKILL.md	Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend s
+skill	competitive-platform-analysis	.claude/ecc/skills/competitive-platform-analysis/SKILL.md	Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. D
+skill	competitive-report-structure	.claude/ecc/skills/competitive-report-structure/SKILL.md	Assemble scored competitor profile cards (from benchmark-methodology) into a decision-grade competitive report with landscape map, competito
+skill	compose-multiplatform-patterns	.claude/ecc/skills/compose-multiplatform-patterns/SKILL.md	Compose Multiplatform and Jetpack Compose patterns for KMP projects — state management, navigation, theming, performance, and platform-speci
+skill	config-gc	.claude/ecc/skills/config-gc/SKILL.md	Garbage collection for your Claude Code configuration. Periodically scans ~/.claude (skills, memory, hooks, permissions, MCP servers, caches
+skill	config-health	.claude/ecc/skills/config-health/SKILL.md	Runtime configuration integrity monitoring for Claude Code. Detects config drift, rule staleness, and hook wiring gaps at startup, with an o
+skill	configure-ecc	.claude/ecc/skills/configure-ecc/SKILL.md	Run the conversational ECC setup wizard inside the current harness: inventory the install, collect scope (user/project/local) and hook mode 
+skill	connections-optimizer	.claude/ecc/skills/connections-optimizer/SKILL.md	Reorganize the user's X and LinkedIn network with review-first pruning, add/follow recommendations, and channel-specific warm outreach draft
+skill	content-engine	.claude/ecc/skills/content-engine/SKILL.md	Create platform-native content systems for X, LinkedIn, TikTok, YouTube, newsletters, and repurposed multi-platform campaigns. Use when the 
+skill	content-hash-cache-pattern	.claude/ecc/skills/content-hash-cache-pattern/SKILL.md	Cache expensive file processing results using SHA-256 content hashes — path-independent, auto-invalidating, with service layer separation. U
+skill	context-and-decisions	.claude/ecc/skills/context-and-decisions/SKILL.md	>-
+skill	context-budget	.claude/ecc/skills/context-budget/SKILL.md	Routes live context checks to the native Codex or Claude Code meter without scanning files, and performs a bounded static component audit on
+skill	continuous-agent-loop	.claude/ecc/skills/continuous-agent-loop/SKILL.md	Patterns for continuous autonomous agent loops with quality gates, evals, and recovery controls. Use when running an agent loop that must se
+skill	continuous-learning-v2	.claude/ecc/skills/continuous-learning-v2/SKILL.md	Instinct-based learning system that observes sessions via hooks, creates atomic instincts with confidence scoring, and evolves them into ski
+skill	continuous-learning	.claude/ecc/skills/continuous-learning/SKILL.md	[DEPRECATED - use continuous-learning-v2] Legacy v1 stop-hook skill extractor. v2 is a strict superset with instinct-based, project-scoped, 
+skill	contract-first	.claude/ecc/skills/contract-first/SKILL.md	Coordinate frontend/backend or service-to-service work through one authoritative machine-checkable contract (OpenAPI, AsyncAPI, Protocol Buf
+skill	conventional-commit-review	.claude/ecc/skills/conventional-commit-review/SKILL.md	Reviews staged changes and drafts a Conventional Commits-compliant commit message with the right type, scope, and length. Use before committ
+skill	cost-aware-llm-pipeline	.claude/ecc/skills/cost-aware-llm-pipeline/SKILL.md	Cost optimization patterns for LLM API usage — model routing by task complexity, budget tracking, retry logic, and prompt caching. Use when 
+skill	cost-tracking	.claude/ecc/skills/cost-tracking/SKILL.md	Track and report Claude Code token usage, spending, and budgets from the local ECC cost-tracker metrics log. Use when the user asks about co
+skill	council-multi-model	.claude/ecc/skills/council-multi-model/SKILL.md	Add one optional external Codex critique after the existing council has produced a decision draft. Use when an ambiguous, high-consequence d
+skill	council	.claude/ecc/skills/council/SKILL.md	Convene a four-voice council for ambiguous decisions, tradeoffs, and go/no-go calls. Use when multiple valid paths exist and you need struct
+skill	counterparty-channel-discipline	.claude/ecc/skills/counterparty-channel-discipline/SKILL.md	Per-channel strict prompts, mention gating, silent observation, and a communication autonomy policy for agents that sit in shared channels w
+skill	cpp-coding-standards	.claude/ecc/skills/cpp-coding-standards/SKILL.md	C++ coding standards based on the C++ Core Guidelines (isocpp.github.io). Use when writing, reviewing, or refactoring C++ code to enforce mo
+skill	cpp-testing	.claude/ecc/skills/cpp-testing/SKILL.md	Use only when writing/updating/fixing C++ tests, configuring GoogleTest/CTest, diagnosing failing or flaky tests, or adding coverage/sanitiz
+skill	crosspost	.claude/ecc/skills/crosspost/SKILL.md	Multi-platform content distribution across X, LinkedIn, Threads, and Bluesky. Adapts content per platform using content-engine patterns. Nev
+skill	csharp-testing	.claude/ecc/skills/csharp-testing/SKILL.md	C# and .NET testing patterns with xUnit, FluentAssertions, mocking, integration tests, and test organization best practices. Use when writin
+skill	customer-billing-ops	.claude/ecc/skills/customer-billing-ops/SKILL.md	Operate customer billing workflows such as subscriptions, refunds, churn triage, billing-portal recovery, and plan analysis using connected 
+skill	customs-trade-compliance	.claude/ecc/skills/customs-trade-compliance/SKILL.md	Codified customs and trade compliance expertise — HS/HTS tariff classification with GRI rules, commercial invoices and entry documentation, 
+skill	dart-flutter-patterns	.claude/ecc/skills/dart-flutter-patterns/SKILL.md	Production-ready Dart and Flutter patterns covering null safety, immutable state with Freezed, async composition, widget architecture, state
+skill	dashboard-builder	.claude/ecc/skills/dashboard-builder/SKILL.md	Build monitoring dashboards that answer real operator questions for Grafana, SigNoz, and similar platforms. Use when turning metrics into a 
+skill	data-scraper-agent	.claude/ecc/skills/data-scraper-agent/SKILL.md	Build a fully automated AI-powered data collection agent for any public source — job boards, prices, news, GitHub, sports, anything. Runs on
+skill	data-throughput-accelerator	.claude/ecc/skills/data-throughput-accelerator/SKILL.md	Diagnose and accelerate large data movement — ingestion, backfill, export, ETL, warehouse loading, manifest catch-up, and table synchronizat
+skill	database-migrations	.claude/ecc/skills/database-migrations/SKILL.md	Safe, reversible database migration patterns: forward-only production changes, expand-contract zero-downtime renames, concurrent indexes, ba
+skill	deep-research	.claude/ecc/skills/deep-research/SKILL.md	Produce cited research reports from multiple web sources using firecrawl and exa MCP tools — plan sub-questions, search and deep-read source
+skill	deepseek-harness-setup	.claude/ecc/skills/deepseek-harness-setup/SKILL.md	Install and operate Everything Claude Code (ECC) on the DeepSeek Harness (DSH): native skill roots (~/.dsh/skills, .agents/skills), the @dee
+skill	defi-amm-security	.claude/ecc/skills/defi-amm-security/SKILL.md	Security checklist for Solidity AMM contracts, liquidity pools, and swap flows. Covers reentrancy, CEI ordering, donation or inflation attac
+skill	delivery-gate	.claude/ecc/skills/delivery-gate/SKILL.md	Stop hook that blocks Claude from finishing until quality checks pass. Detects rationalization patterns (surface text heuristics), stale lea
+skill	deployment-patterns	.claude/ecc/skills/deployment-patterns/SKILL.md	Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checkli
+skill	design-system	.claude/ecc/skills/design-system/SKILL.md	Generate a design system from an existing codebase or audit one for visual consistency: extract tokens (colors, typography, spacing, shadows
+skill	dev-team	.claude/ecc/skills/dev-team/SKILL.md	Simulate a collaborative dev team session where multiple role-based personas (PM, Architect, Developer, QA) respond to the same problem toge
+skill	devfleet	.claude/ecc/skills/devfleet/SKILL.md	Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, 
+skill	django-celery	.claude/ecc/skills/django-celery/SKILL.md	Django + Celery async task patterns — configuration, task design, beat scheduling, retries, canvas workflows, monitoring, and testing. Use w
+skill	django-patterns	.claude/ecc/skills/django-patterns/SKILL.md	Django architecture patterns, REST API design with DRF, ORM best practices, caching, signals, middleware, and production-grade Django apps. 
+skill	django-security	.claude/ecc/skills/django-security/SKILL.md	Django security best practices, authentication, authorization, CSRF protection, SQL injection prevention, XSS prevention, and secure deploym
+skill	django-tdd	.claude/ecc/skills/django-tdd/SKILL.md	Django testing strategies with pytest-django, TDD methodology, factory_boy, mocking, coverage, and testing Django REST Framework APIs. Use w
+skill	django-verification	.claude/ecc/skills/django-verification/SKILL.md	Run the full Django verification loop — environment check, mypy/ruff/black linting, migration safety, pytest with coverage targets, pip-audi
+skill	dmux-workflows	.claude/ecc/skills/dmux-workflows/SKILL.md	Multi-agent orchestration using dmux (tmux pane manager for AI agents). Patterns for parallel agent workflows across Claude Code, Codex, Ope
+skill	docker-patterns	.claude/ecc/skills/docker-patterns/SKILL.md	Docker and Docker Compose patterns for local development, hardened CLI installer harnesses, container security, networking, volumes, and mul
+skill	docs-governance	.claude/ecc/skills/docs-governance/SKILL.md	Route broad documentation-governance requests to existing ECC skills and run an opt-in, read-only audit of mapped documentation roles, links
+skill	documentation-lookup	.claude/ecc/skills/documentation-lookup/SKILL.md	Use up-to-date library and framework docs via Context7 MCP instead of training data. Activates for setup questions, API references, code exa
+skill	dotnet-patterns	.claude/ecc/skills/dotnet-patterns/SKILL.md	Idiomatic C# and .NET patterns, conventions, dependency injection, async/await, and best practices for building robust, maintainable .NET ap
+skill	dynamic-workflow-mode	.claude/ecc/skills/dynamic-workflow-mode/SKILL.md	Design task-local harnesses, eval gates, and reusable skill extraction for Claude dynamic workflow mode and other adaptive agent harnesses. 
+skill	e2e-testing	.claude/ecc/skills/e2e-testing/SKILL.md	Playwright E2E testing patterns, Page Object Model, configuration, CI/CD integration, artifact management, and flaky test strategies. Use wh
+skill	ecc-contribution-review	.claude/ecc/skills/ecc-contribution-review/SKILL.md	Prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit obse
+skill	ecc-guide	.claude/ecc/skills/ecc-guide/SKILL.md	Answer questions about ECC by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead o
+skill	ecc-recipes	.claude/ecc/skills/ecc-recipes/SKILL.md	Map a described workflow to the right ECC command group with run-order and stop condition, or browse all command-group recipe families read 
+skill	ecc-tools-cost-audit	.claude/ecc/skills/ecc-tools-cost-audit/SKILL.md	Evidence-first ECC Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, d
+skill	email-ops	.claude/ecc/skills/email-ops/SKILL.md	Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for ECC. Use when the user wants to organi
+skill	energy-procurement	.claude/ecc/skills/energy-procurement/SKILL.md	Procure electricity and natural gas for commercial and industrial facilities: tariff and rate-schedule optimization, demand-charge mitigatio
+skill	enterprise-agent-ops	.claude/ecc/skills/enterprise-agent-ops/SKILL.md	Operational controls for long-lived or cloud-hosted agent systems — runtime lifecycle (start, pause, stop, restart), observability (logs, me
+skill	error-handling	.claude/ecc/skills/error-handling/SKILL.md	Patterns for robust error handling across TypeScript, Python, and Go. Covers typed errors, error boundaries, retries, circuit breakers, and 
+skill	esign-field-placement	.claude/ecc/skills/esign-field-placement/SKILL.md	Deterministic method for placing signature, date, and text fields in a web e-signature composer through a browser automation session, using 
+skill	eval-harness	.claude/ecc/skills/eval-harness/SKILL.md	Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based
+skill	evm-token-decimals	.claude/ecc/skills/evm-token-decimals/SKILL.md	Prevent silent decimal mismatch bugs across EVM chains. Covers runtime decimal lookup, chain-aware caching, bridged-token precision drift, a
+skill	exa-search	.claude/ecc/skills/exa-search/SKILL.md	Neural search via Exa MCP for web, code, and company research. Use when the user needs web search, code examples, company intel, people look
+skill	fal-ai-media	.claude/ecc/skills/fal-ai-media/SKILL.md	Unified media generation via fal.ai MCP — image, video, and audio. Covers text-to-image (Nano Banana), text/image-to-video (Seedance, Kling,
+skill	fastapi-patterns	.claude/ecc/skills/fastapi-patterns/SKILL.md	FastAPI best practices covering project structure, Pydantic v2 schemas, dependency injection, async handlers, authentication, authorization,
+skill	finance-billing-ops	.claude/ecc/skills/finance-billing-ops/SKILL.md	Evidence-first revenue, pricing, refunds, team-billing, and billing-model truth workflow for ECC. Use when the user wants a sales snapshot, 
+skill	flox-environments	.claude/ecc/skills/flox-environments/SKILL.md	Create reproducible, cross-platform (macOS/Linux) development environments with Flox, a declarative Nix-based environment manager. Use when 
+skill	flutter-dart-code-review	.claude/ecc/skills/flutter-dart-code-review/SKILL.md	Library-agnostic Flutter/Dart code review checklist covering widget best practices, state management patterns (BLoC, Riverpod, Provider, Get
+skill	foundation-models-on-device	.claude/ecc/skills/foundation-models-on-device/SKILL.md	Apple FoundationModels framework for on-device LLM — text generation, guided generation with @Generable, tool calling, and snapshot streamin
+skill	frontend-a11y	.claude/ecc/skills/frontend-a11y/SKILL.md	Accessibility patterns for React and Next.js — semantic HTML, ARIA attributes, form labeling, keyboard navigation, focus management, and scr
+skill	frontend-design-direction	.claude/ecc/skills/frontend-design-direction/SKILL.md	Set an ECC-specific frontend design direction for production UI work. Use when building or improving websites, dashboards, applications, com
+skill	frontend-patterns	.claude/ecc/skills/frontend-patterns/SKILL.md	Frontend development patterns for React, Next.js, state management, performance optimization, and UI best practices. Use when building or re
+skill	frontend-slides	.claude/ecc/skills/frontend-slides/SKILL.md	Create stunning, animation-rich HTML presentations from scratch or by converting PowerPoint files. Use when the user wants to build a presen
+skill	fsharp-testing	.claude/ecc/skills/fsharp-testing/SKILL.md	F# testing patterns with xUnit, FsUnit, Unquote, FsCheck property-based testing, integration tests, and test organization best practices. Us
+skill	gan-style-harness	.claude/ecc/skills/gan-style-harness/SKILL.md	GAN-inspired Generator-Evaluator agent harness for building high-quality applications autonomously. Based on Anthropic's March 2026 harness 
+skill	gateguard	.claude/ecc/skills/gateguard/SKILL.md	PreToolUse fact-forcing gate that denies the first Edit/Write/Bash (including MultiEdit and NotebookEdit) attempt until the agent presents c
+skill	generating-python-installer	.claude/ecc/skills/generating-python-installer/SKILL.md	Commercial-grade Python installer expert for Windows: Nuitka extreme compilation, dist slimming, DLL footprint analysis, and Inno Setup pack
+skill	git-workflow	.claude/ecc/skills/git-workflow/SKILL.md	Git workflow patterns including branching strategies, commit conventions, keeping history clean and readable, tidying local commits before m
+skill	github-ops	.claude/ecc/skills/github-ops/SKILL.md	GitHub repository operations, automation, and management. Issue triage, PR management, CI/CD operations, release management, and security mo
+skill	godot-patterns	.claude/ecc/skills/godot-patterns/SKILL.md	Idiomatic Godot 4 GDScript patterns - static typing, scene and node design, signals, resources, autoloads, input, and lifecycle safety. Use 
+skill	godot-testing	.claude/ecc/skills/godot-testing/SKILL.md	Testing Godot 4 GDScript projects - a zero-dependency headless check scene, gdUnit4 and GUT suites, scene-runner tests, signal assertions, a
+skill	golang-patterns	.claude/ecc/skills/golang-patterns/SKILL.md	Idiomatic Go patterns, best practices, and conventions for building robust, efficient, and maintainable Go applications. Use when writing or
+skill	golang-testing	.claude/ecc/skills/golang-testing/SKILL.md	Go testing patterns including table-driven tests, subtests, benchmarks, fuzzing, and test coverage. Follows TDD methodology with idiomatic G
+skill	google-workspace-ops	.claude/ecc/skills/google-workspace-ops/SKILL.md	Operate across Google Drive, Docs, Sheets, and Slides as one workflow surface for plans, trackers, decks, and shared documents. Use when the
+skill	growth-log	.claude/ecc/skills/growth-log/SKILL.md	Write growth log entries that extract reusable patterns from completed work — root cause, transferable rule, and a recognizable signal — ins
+skill	healthcare-cdss-patterns	.claude/ecc/skills/healthcare-cdss-patterns/SKILL.md	Clinical Decision Support System (CDSS) development patterns. Drug interaction checking, dose validation, clinical scoring (NEWS2, qSOFA), a
+skill	healthcare-emr-patterns	.claude/ecc/skills/healthcare-emr-patterns/SKILL.md	EMR/EHR development patterns for healthcare applications. Clinical safety, encounter workflows, prescription generation, clinical decision s
+skill	healthcare-eval-harness	.claude/ecc/skills/healthcare-eval-harness/SKILL.md	Patient safety evaluation harness for healthcare application deployments. Automated test suites for CDSS accuracy, PHI exposure, clinical wo
+skill	healthcare-phi-compliance	.claude/ecc/skills/healthcare-phi-compliance/SKILL.md	Protected Health Information (PHI) and PII compliance patterns for healthcare applications: data classification, row-level access control, t
+skill	hermes-imports	.claude/ecc/skills/hermes-imports/SKILL.md	Convert local Hermes operator workflows into sanitized ECC skills and release-pack artifacts. Use when preparing a Hermes workflow for publi
+skill	hexagonal-architecture	.claude/ecc/skills/hexagonal-architecture/SKILL.md	Design, implement, and refactor Ports & Adapters systems with clear domain boundaries, dependency inversion, and testable use-case orchestra
+skill	hipaa-compliance	.claude/ecc/skills/hipaa-compliance/SKILL.md	HIPAA-specific entrypoint for healthcare privacy and security work. Use when a task is explicitly framed around HIPAA, PHI handling, covered
+skill	homelab-network-readiness	.claude/ecc/skills/homelab-network-readiness/SKILL.md	Readiness checklist for homelab VLAN segmentation, local DNS filtering (Pi-hole, AdGuard Home), and WireGuard-style remote access. Use when 
+skill	homelab-network-setup	.claude/ecc/skills/homelab-network-setup/SKILL.md	Practical home and homelab network planning for gateways, switches, access points, IP ranges, DHCP reservations, DNS, cabling, and common be
+skill	homelab-pihole-dns	.claude/ecc/skills/homelab-pihole-dns/SKILL.md	Pi-hole installation, blocklist management, DNS-over-HTTPS setup, DHCP integration, local DNS records, and troubleshooting broken DNS resolu
+skill	homelab-vlan-segmentation	.claude/ecc/skills/homelab-vlan-segmentation/SKILL.md	Segmenting home networks into VLANs for IoT, guest, trusted, and server traffic using UniFi, pfSense/OPNsense, and MikroTik — including swit
+skill	homelab-wireguard-vpn	.claude/ecc/skills/homelab-wireguard-vpn/SKILL.md	WireGuard VPN server setup, peer configuration, key generation, split tunneling vs full tunnel routing, and remote access to a home network 
+skill	hookify-rules	.claude/ecc/skills/hookify-rules/SKILL.md	Create and configure hookify rules — markdown files with YAML frontmatter that match bash, file, prompt, or stop events by regex or conditio
+skill	i18n-sync	.claude/ecc/skills/i18n-sync/SKILL.md	Translate and synchronize application JSON locale files using source-key usage, project terminology, and focused validation. Use when adding
+skill	inherit-legacy-style	.claude/ecc/skills/inherit-legacy-style/SKILL.md	Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a 
+skill	intent-driven-development	.claude/ecc/skills/intent-driven-development/SKILL.md	Turn ambiguous or high-impact product and engineering changes into scoped, verifiable acceptance criteria before or alongside implementation
+skill	inventory-demand-planning	.claude/ecc/skills/inventory-demand-planning/SKILL.md	Codified demand planning expertise for multi-location retailers: demand forecasting method selection, ABC/XYZ segmentation, safety stock and
+skill	investor-materials	.claude/ecc/skills/investor-materials/SKILL.md	Create and update pitch decks, one-pagers, investor memos, accelerator applications, financial models, and fundraising materials. Use when t
+skill	investor-outreach	.claude/ecc/skills/investor-outreach/SKILL.md	Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outrea
+skill	ios-icon-gen	.claude/ecc/skills/ios-icon-gen/SKILL.md	Generate iOS app icons as PNG imagesets for Xcode asset catalogs from SF Symbols (5000+ Apple-native) or Iconify API (275k+ open source icon
+skill	issue-review	.claude/ecc/skills/issue-review/SKILL.md	Review a GitHub issue the way /code-review reviews a PR. Fetches the issue with the gh CLI, checks the report against the current codebase, 
+skill	iterative-retrieval	.claude/ecc/skills/iterative-retrieval/SKILL.md	Pattern for progressively refining context retrieval to solve the subagent context problem. Use when a subagent lacks the context it needs a
+skill	ito-baskets	.claude/ecc/skills/ito-baskets/SKILL.md	Read-only Itô basket and prediction-market data skill. Index the live basket catalog, compare a basket against user-supplied research or a w
+skill	ito-compute	.claude/ecc/skills/ito-compute/SKILL.md	Query live GPU inventory, submit an authenticated Itô fixed-rate RFQ, inspect RFQ or procurement status, revoke device credentials, and run 
+skill	ito-inference	.claude/ecc/skills/ito-inference/SKILL.md	Inspect the availability of model serving on a completed Itô compute booking and, when the canonical backend becomes available, hand off an 
+skill	ito-training	.claude/ecc/skills/ito-training/SKILL.md	Inspect the availability of ML training on a completed Itô compute booking and, when the canonical backend becomes available, hand off an ex
+skill	java-coding-standards	.claude/ecc/skills/java-coding-standards/SKILL.md	Java coding standards for Spring Boot and Quarkus services: naming, immutability, Optional usage, streams, exceptions, generics, CDI, reacti
+skill	jira-integration	.claude/ecc/skills/jira-integration/SKILL.md	Retrieves Jira tickets, analyzes requirements, updates ticket status, adds comments, or transitions issues via MCP or direct REST API patter
+skill	jpa-patterns	.claude/ecc/skills/jpa-patterns/SKILL.md	JPA/Hibernate patterns for entity design, relationships, query optimization, transactions, auditing, indexing, pagination, and pooling in Sp
+skill	knowledge-ops	.claude/ecc/skills/knowledge-ops/SKILL.md	Knowledge base management, ingestion, sync, and retrieval across multiple storage layers (local files, MCP memory, vector stores, Git repos)
+skill	kotlin-coroutines-flows	.claude/ecc/skills/kotlin-coroutines-flows/SKILL.md	Kotlin Coroutines and Flow patterns for Android and KMP — structured concurrency, Flow operators, StateFlow, error handling, and testing. Us
+skill	kotlin-exposed-patterns	.claude/ecc/skills/kotlin-exposed-patterns/SKILL.md	JetBrains Exposed ORM patterns including DSL queries, DAO pattern, transactions, HikariCP connection pooling, Flyway migrations, and reposit
+skill	kotlin-ktor-patterns	.claude/ecc/skills/kotlin-ktor-patterns/SKILL.md	Ktor server patterns including routing DSL, plugins, authentication, Koin DI, kotlinx.serialization, WebSockets, and testApplication testing
+skill	kotlin-patterns	.claude/ecc/skills/kotlin-patterns/SKILL.md	Idiomatic Kotlin patterns, best practices, and conventions for building robust, efficient, and maintainable Kotlin applications with corouti
+skill	kotlin-testing	.claude/ecc/skills/kotlin-testing/SKILL.md	Kotlin testing patterns with Kotest, MockK, coroutine testing, property-based testing, and Kover coverage. Follows TDD methodology with idio
+skill	kubernetes-patterns	.claude/ecc/skills/kubernetes-patterns/SKILL.md	Kubernetes workload patterns, resource management, RBAC, probes, autoscaling, ConfigMap/Secret handling, and kubectl debugging for productio
+skill	laravel-patterns	.claude/ecc/skills/laravel-patterns/SKILL.md	Laravel architecture patterns, routing/controllers, Eloquent ORM, service layers, queues, events, caching, and API resources for production 
+skill	laravel-plugin-discovery	.claude/ecc/skills/laravel-plugin-discovery/SKILL.md	Discover and evaluate Laravel packages via LaraPlugins.io MCP. Use when the user wants to find plugins, check package health, or assess Lara
+skill	laravel-security	.claude/ecc/skills/laravel-security/SKILL.md	Laravel security best practices — authentication, authorization, Eloquent safety, CSRF, XSS prevention, API security, and secure deployment 
+skill	laravel-tdd	.claude/ecc/skills/laravel-tdd/SKILL.md	Laravel testing strategies with PHPUnit, Pest, model factories, HTTP tests, Sanctum authentication testing, mocking, and coverage. Use when 
+skill	laravel-verification	.claude/ecc/skills/laravel-verification/SKILL.md	Verification loop for Laravel projects: env checks, linting, static analysis, tests with coverage, security scans, and deployment readiness.
+skill	latency-critical-systems	.claude/ecc/skills/latency-critical-systems/SKILL.md	Optimize and verify latency-sensitive systems — realtime dashboards, market data feeds, streaming agents, execution gateways, queues, and ca
+skill	lead-intelligence	.claude/ecc/skills/lead-intelligence/SKILL.md	AI-native lead intelligence and outreach pipeline. Replaces Apollo, Clay, and ZoomInfo with agent-powered signal scoring, mutual ranking, wa
+skill	leanrea	.claude/ecc/skills/leanrea/SKILL.md	Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite da
+skill	liquid-glass-design	.claude/ecc/skills/liquid-glass-design/SKILL.md	iOS 26 Liquid Glass design system — dynamic glass material with blur, reflection, and interactive morphing for SwiftUI, UIKit, and WidgetKit
+skill	living-docs-governance	.claude/ecc/skills/living-docs-governance/SKILL.md	Keep a long-lived project's documentation from rotting by assigning existing project docs clear constitution, map, status, and history roles
+skill	llm-trading-agent-security	.claude/ecc/skills/llm-trading-agent-security/SKILL.md	Security patterns for autonomous trading agents with wallet or transaction authority. Covers prompt injection, spend limits, pre-send simula
+skill	logistics-exception-management	.claude/ecc/skills/logistics-exception-management/SKILL.md	Codified freight-exception handling expertise for shipment delays, damages, losses, shortages, and carrier disputes, with escalation protoco
+skill	loop-design-check	.claude/ecc/skills/loop-design-check/SKILL.md	Design a goal-oriented agent loop or review one for failure modes: spinning, Goodhart-gaming the verifier, or running a wrong answer to comp
+skill	mailtrap-email-integration	.claude/ecc/skills/mailtrap-email-integration/SKILL.md	Guides agents through integrating transactional email sending via Mailtrap's Email API, including sandbox testing, domain verification, and 
+skill	make-interfaces-feel-better	.claude/ecc/skills/make-interfaces-feel-better/SKILL.md	Apply concrete design-engineering details that make interfaces feel polished. Use when reviewing or improving UI spacing, typography, border
+skill	manim-video	.claude/ecc/skills/manim-video/SKILL.md	Build reusable Manim explainers for technical concepts, graphs, system diagrams, and product walkthroughs, then hand off to the wider ECC vi
+skill	market-research	.claude/ecc/skills/market-research/SKILL.md	Conduct market research, competitive analysis, investor due diligence, and industry intelligence with source attribution and decision-orient
+skill	marketing-campaign	.claude/ecc/skills/marketing-campaign/SKILL.md	End-to-end marketing campaign planning and execution. Covers audience research, positioning, campaign angle definition, landing page copy, e
+skill	master-agreement-generator	.claude/ecc/skills/master-agreement-generator/SKILL.md	Generate review drafts of counterparty master agreements from one template plus a JSON spec, with role-selected clauses and a Schedule A wor
+skill	mcp-dependency-review	.claude/ecc/skills/mcp-dependency-review/SKILL.md	Statically review MCP configuration for mutable package references before approval or CI, without executing discovered MCP servers. Use when
+skill	mcp-server-patterns	.claude/ecc/skills/mcp-server-patterns/SKILL.md	Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official M
+skill	messages-ops	.claude/ecc/skills/messages-ops/SKILL.md	Evidence-first live messaging workflow for ECC. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thre
+skill	ml-adoption-playbook	.claude/ecc/skills/ml-adoption-playbook/SKILL.md	End-to-end methodology for AI agents and software engineers to add machine learning algorithms to existing non-ML codebases. Covers problem 
+skill	mle-workflow	.claude/ecc/skills/mle-workflow/SKILL.md	Production machine-learning engineering workflow for data contracts, reproducible training, model evaluation, deployment, monitoring, and ro
+skill	module-governance	.claude/ecc/skills/module-governance/SKILL.md	>-
+skill	module-regression	.claude/ecc/skills/module-regression/SKILL.md	>-
+skill	motion-advanced	.claude/ecc/skills/motion-advanced/SKILL.md	Advanced motion patterns for React / Next.js — drag & drop, gestures, text animations, SVG path drawing, custom hooks, imperative sequences 
+skill	motion-foundations	.claude/ecc/skills/motion-foundations/SKILL.md	Motion tokens, spring presets, performance rules, device adaptation, accessibility enforcement, and SSR safety for React / Next.js using mot
+skill	motion-patterns	.claude/ecc/skills/motion-patterns/SKILL.md	Production-ready animation patterns for React / Next.js — button, modal, toast, stagger, page transitions, exit animations, scroll, and layo
+skill	mybatis-patterns	.claude/ecc/skills/mybatis-patterns/SKILL.md	MyBatis and MyBatis-Spring patterns for mapper design, XML and annotation SQL, result mapping, dynamic SQL safety, transactions, batching, p
+skill	mysql-patterns	.claude/ecc/skills/mysql-patterns/SKILL.md	MySQL and MariaDB schema, query, indexing, transaction, replication, and connection-pool patterns for production backends. Use when designin
+skill	nanoclaw-repl	.claude/ecc/skills/nanoclaw-repl/SKILL.md	Operate and extend NanoClaw, ECC's zero-dependency session-aware REPL, with persistent markdown-backed sessions and slash commands for model
+skill	nasiko-control-plane	.claude/ecc/skills/nasiko-control-plane/SKILL.md	Manage the experimental Nasiko CLI lifecycle through ECC — read-only status checks, consent-gated install of the pinned qualified version wi
+skill	nestjs-patterns	.claude/ecc/skills/nestjs-patterns/SKILL.md	NestJS architecture patterns for modules, controllers, providers, DTO validation, guards, interceptors, config, and production-grade TypeScr
+skill	netmiko-ssh-automation	.claude/ecc/skills/netmiko-ssh-automation/SKILL.md	Safe Python Netmiko patterns for read-only collection, bounded batch SSH, TextFSM parsing, guarded config changes, timeouts, and network aut
+skill	network-bgp-diagnostics	.claude/ecc/skills/network-bgp-diagnostics/SKILL.md	Diagnostics-only BGP troubleshooting patterns for neighbor state, route exchange, prefix policy, AS path inspection, and safe evidence colle
+skill	network-config-validation	.claude/ecc/skills/network-config-validation/SKILL.md	Pre-deployment checks for router and switch configuration, including dangerous commands, duplicate addresses, subnet overlaps, stale referen
+skill	network-interface-health	.claude/ecc/skills/network-interface-health/SKILL.md	Diagnose interface errors, drops, CRCs, duplex mismatches, flapping, speed negotiation issues, and counter trends on routers, switches, and 
+skill	nextjs-turbopack	.claude/ecc/skills/nextjs-turbopack/SKILL.md	Next.js 16+ and Turbopack guidance — incremental Rust bundling, file-system caching, faster dev startup and HMR, Turbopack vs webpack tradeo
+skill	nodejs-keccak256	.claude/ecc/skills/nodejs-keccak256/SKILL.md	Prevent Ethereum hashing bugs in JavaScript and TypeScript. Node's sha3-256 is NIST SHA3, not Ethereum Keccak-256, and silently breaks selec
+skill	nutrient-document-processing	.claude/ecc/skills/nutrient-document-processing/SKILL.md	Process, convert, OCR, extract, redact, sign, and fill documents using the Nutrient DWS API. Works with PDFs, DOCX, XLSX, PPTX, HTML, and im
+skill	nuxt4-patterns	.claude/ecc/skills/nuxt4-patterns/SKILL.md	Nuxt 4 app patterns for hydration safety, performance, route rules, lazy loading, and SSR-safe data fetching with useFetch and useAsyncData.
+skill	openclaw-persona-forge	.claude/ecc/skills/openclaw-persona-forge/SKILL.md	为 OpenClaw AI Agent 锻造完整的龙虾灵魂方案。根据用户偏好或随机抽卡， 输出身份定位、灵魂描述(SOUL.md)、角色化底线规则、名字和头像生图提示词。 如当前环境提供已审核的生图 skill，可自动生成统一风格头像图片。 当用户需要创建、设计或定制 OpenC
+skill	opensource-pipeline	.claude/ecc/skills/opensource-pipeline/SKILL.md	Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, sanitizer, packager). T
+skill	operator-approval-loop	.claude/ecc/skills/operator-approval-loop/SKILL.md	Operator approval contract with internal filing notices for agent-drafted outbound messages, hashed drafts, epoch-keyed decisions, durable d
+skill	orch-add-feature	.claude/ecc/skills/orch-add-feature/SKILL.md	Orchestrate building a brand-new feature end to end — research, plan, TDD implementation, review, and gated commit — by delegating each phas
+skill	orch-build-mvp	.claude/ecc/skills/orch-build-mvp/SKILL.md	Orchestrate bootstrapping a working MVP from a design or spec document — ingest the SDD/PRD, plan thin vertical slices, scaffold the first e
+skill	orch-change-feature	.claude/ecc/skills/orch-change-feature/SKILL.md	Orchestrate altering an existing, working feature to new desired behavior — update its tests to the new spec, change the implementation to m
+skill	orch-fix-defect	.claude/ecc/skills/orch-fix-defect/SKILL.md	Orchestrate fixing a bug — reproduce it as a failing regression test, fix to green, review, and gated commit — by delegating each phase to t
+skill	orch-pipeline	.claude/ecc/skills/orch-pipeline/SKILL.md	Shared orchestration engine behind the orch-* skill family — the gated Research-Plan-TDD-Review-Commit pipeline, size classifier, agent and 
+skill	orch-refine-code	.claude/ecc/skills/orch-refine-code/SKILL.md	Orchestrate a behavior-preserving refactor — confirm tests are green, restructure without changing behavior, keep tests green, review, and g
+skill	osint-investigation	.claude/ecc/skills/osint-investigation/SKILL.md	Sparse-clue OSINT investigation methodology for extracting overlooked leads, connecting fragmented evidence, and testing explanations across
+skill	parallel-execution-optimizer	.claude/ecc/skills/parallel-execution-optimizer/SKILL.md	Speed up a task by turning it into a dependency graph of parallel lanes with a lane matrix, batched reads and checks, write surfaces isolate
+skill	perl-patterns	.claude/ecc/skills/perl-patterns/SKILL.md	Modern Perl 5.36+ idioms, best practices, and conventions for building robust, maintainable Perl applications. Use when writing or reviewing
+skill	perl-security	.claude/ecc/skills/perl-security/SKILL.md	Comprehensive Perl security covering taint mode, input validation, safe process execution, DBI parameterized queries, web security (XSS/SQLi
+skill	perl-testing	.claude/ecc/skills/perl-testing/SKILL.md	Perl testing patterns using Test2::V0, Test::More, prove runner, mocking, coverage with Devel::Cover, and TDD methodology. Use when writing 
+skill	plan-canvas	.claude/ecc/skills/plan-canvas/SKILL.md	Open plans and HTML artifacts in a local browser canvas where the human annotates elements, chats, and approves or requests changes without 
+skill	plan-orchestrate	.claude/ecc/skills/plan-orchestrate/SKILL.md	Read a plan document, decompose it into steps, classify each step, and emit the ready-to-paste ECC slash command for that step, carrying the
+skill	plankton-code-quality	.claude/ecc/skills/plankton-code-quality/SKILL.md	Write-time code quality enforcement using Plankton — auto-formatting, linting, and Claude-powered fixes on every file edit via hooks. Use wh
+skill	platform-factory	.claude/ecc/skills/platform-factory/SKILL.md	Build deterministic OCI images, SBOM/provenance evidence and hardened container or microVM runs from a compiled executable with the Platform
+skill	postgres-patterns	.claude/ecc/skills/postgres-patterns/SKILL.md	PostgreSQL database patterns for query optimization, schema design, indexing, and security. Based on Supabase best practices. Use when desig
+skill	prediction-market-oracle-research	.claude/ecc/skills/prediction-market-oracle-research/SKILL.md	Research prediction markets as data sources or oracle signals for products, agents, dashboards, and corporate decision intelligence. Use for
+skill	prediction-market-risk-review	.claude/ecc/skills/prediction-market-risk-review/SKILL.md	Review prediction-market, basket, oracle, and trading-agent workflows for compliance, safety, data-quality, privacy, and execution risk. Use
+skill	prisma-patterns	.claude/ecc/skills/prisma-patterns/SKILL.md	Prisma ORM patterns for TypeScript backends — schema design, query optimization, transactions, pagination, and critical traps like updateMan
+skill	product-capability	.claude/ecc/skills/product-capability/SKILL.md	Translate PRD intent, roadmap asks, or product discussions into an implementation-ready capability plan that exposes constraints, invariants
+skill	product-lens	.claude/ecc/skills/product-lens/SKILL.md	Validate the why before building through four product diagnostics — a YC-style product diagnostic that produces PRODUCT-BRIEF.md with a go/n
+skill	production-audit	.claude/ecc/skills/production-audit/SKILL.md	Local-evidence production readiness audit for shipped apps, pre-launch reviews, post-merge checks, and "what breaks in prod?" questions with
+skill	production-scheduling	.claude/ecc/skills/production-scheduling/SKILL.md	Codified expertise for production scheduling, job sequencing, line balancing, changeover optimization, and bottleneck resolution in discrete
+skill	project-flow-ops	.claude/ecc/skills/project-flow-ops/SKILL.md	Operate execution flow across GitHub and Linear by triaging issues and pull requests, linking active work, and keeping GitHub public-facing 
+skill	prompt-caching-strategy	.claude/ecc/skills/prompt-caching-strategy/SKILL.md	>-
+skill	prompt-optimizer	.claude/ecc/skills/prompt-optimizer/SKILL.md	Analyze draft prompts, detect intent and missing context, match ECC commands, skills, and agents, and output a ready-to-paste optimized prom
+skill	python-patterns	.claude/ecc/skills/python-patterns/SKILL.md	Pythonic idioms, PEP 8 standards, type hints, and best practices for building robust, efficient, and maintainable Python applications. Use w
+skill	python-testing	.claude/ecc/skills/python-testing/SKILL.md	Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. Use when writing pyt
+skill	pytorch-patterns	.claude/ecc/skills/pytorch-patterns/SKILL.md	PyTorch deep learning patterns and best practices for building robust, efficient, and reproducible training pipelines, model architectures, 
+skill	quality-nonconformance	.claude/ecc/skills/quality-nonconformance/SKILL.md	Quality control and non-conformance management for regulated manufacturing (FDA 21 CFR 820, IATF 16949, AS9100): NCR lifecycle and dispositi
+skill	quarkus-patterns	.claude/ecc/skills/quarkus-patterns/SKILL.md	Quarkus 3.x LTS architecture patterns with Camel for messaging, RESTful API design, CDI services, data access with Panache, and async proces
+skill	quarkus-security	.claude/ecc/skills/quarkus-security/SKILL.md	Quarkus security implementation patterns: JWT and OIDC authentication, @RolesAllowed RBAC and SecurityIdentity checks, Bean Validation and c
+skill	quarkus-tdd	.claude/ecc/skills/quarkus-tdd/SKILL.md	Test-driven development for Quarkus 3.x LTS using JUnit 5, Mockito, REST Assured, Camel testing, and JaCoCo. Use when adding features, fixin
+skill	quarkus-verification	.claude/ecc/skills/quarkus-verification/SKILL.md	Verification loop for Quarkus projects: build, static analysis (Checkstyle, PMD, SpotBugs), tests with JaCoCo coverage, OWASP dependency and
+skill	rails-patterns	.claude/ecc/skills/rails-patterns/SKILL.md	Ruby on Rails framework patterns for Rails 7.1+ and 8.x apps. Covers the directory contract, skinny controllers with service objects, form o
+skill	rails-security	.claude/ecc/skills/rails-security/SKILL.md	Ruby on Rails security practices for Rails 7.1+ and 8.x apps. Covers production configuration, authentication, authorization, strong paramet
+skill	ralphinho-rfc-pipeline	.claude/ecc/skills/ralphinho-rfc-pipeline/SKILL.md	Split an RFC into a multi-agent execution DAG — decompose into work units with dependencies and acceptance tests, run research, plan, implem
+skill	react-native-patterns	.claude/ecc/skills/react-native-patterns/SKILL.md	React Native and Expo app patterns — Expo Router navigation, state separation (server/client/route/form), TanStack Query data fetching with 
+skill	react-patterns	.claude/ecc/skills/react-patterns/SKILL.md	React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetchin
+skill	react-performance	.claude/ecc/skills/react-performance/SKILL.md	React and Next.js performance optimization patterns adapted from Vercel Engineering's React Best Practices (https://github.com/vercel-labs/a
+skill	react-testing	.claude/ecc/skills/react-testing/SKILL.md	React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decisio
+skill	recsys-pipeline-architect	.claude/ecc/skills/recsys-pipeline-architect/SKILL.md	Design composable recommendation, ranking, and feed pipelines using the six-stage Source→Hydrator→Filter→Scorer→Selector→SideEffect framewor
+skill	recursive-decision-ledger	.claude/ecc/skills/recursive-decision-ledger/SKILL.md	Run repeated rollouts ("Prime Gauss" style recursive prompting) while keeping an append-only decision ledger of trials, marks, coherence che
+skill	redis-patterns	.claude/ecc/skills/redis-patterns/SKILL.md	Redis data structure patterns, caching strategies, distributed locks, rate limiting, pub/sub, and connection management for production appli
+skill	regex-vs-llm-structured-text	.claude/ecc/skills/regex-vs-llm-structured-text/SKILL.md	Decision framework for parsing structured text (quizzes, forms, invoices, receipts, tables) with a hybrid regex-first pipeline — regex extra
+skill	remotion-video-creation	.claude/ecc/skills/remotion-video-creation/SKILL.md	Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transition
+skill	repo-scan	.claude/ecc/skills/repo-scan/SKILL.md	Bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable commit. Use when repo-scan must be installed before r
+skill	research-ops	.claude/ecc/skills/research-ops/SKILL.md	Evidence-first current-state research workflow for ECC. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation bu
+skill	returns-reverse-logistics	.claude/ecc/skills/returns-reverse-logistics/SKILL.md	Codified expertise for returns authorization, receipt and inspection, disposition decisions, refund processing, fraud detection, and warrant
+skill	roundhouse-x402	.claude/ecc/skills/roundhouse-x402/SKILL.md	Discover x402-paid services and ERC-8004 agent identity via Roundhouse (open catalog, paid SQL, MCP server, rh-x402 CLI), and optionally set
+skill	rules-distill	.claude/ecc/skills/rules-distill/SKILL.md	Scan skills to extract cross-cutting principles and distill them into rules — append, revise, or create new rule files. Use when the same pr
+skill	rust-patterns	.claude/ecc/skills/rust-patterns/SKILL.md	Idiomatic Rust patterns, ownership, error handling, traits, concurrency, and best practices for building safe, performant applications. Use 
+skill	rust-testing	.claude/ecc/skills/rust-testing/SKILL.md	Rust testing patterns including unit tests, integration tests, async testing, property-based testing, mocking, and coverage. Follows TDD met
+skill	safety-guard	.claude/ecc/skills/safety-guard/SKILL.md	Guard against destructive operations with three modes: Careful intercepts dangerous commands (rm -rf, git push --force, DROP TABLE) for conf
+skill	santa-method	.claude/ecc/skills/santa-method/SKILL.md	Multi-agent adversarial verification: two independent reviewers with the same rubric must both pass before output ships, with a fix-and-re-r
+skill	scientific-db-openalex-database	.claude/ecc/skills/scientific-db-openalex-database/SKILL.md	OpenAlex REST API workflows for cross-disciplinary literature search, DOI/PMID lookup, open-access links, citation counts, and reproducible 
+skill	scientific-db-pubmed-database	.claude/ecc/skills/scientific-db-pubmed-database/SKILL.md	Direct PubMed and NCBI E-utilities search workflows for biomedical literature, MeSH queries, PMID lookup, citation retrieval, and API-backed
+skill	scientific-db-uspto-database	.claude/ecc/skills/scientific-db-uspto-database/SKILL.md	USPTO patent and trademark data workflow for official record lookup, PatentSearch queries, TSDR checks, assignment data, and reproducible IP
+skill	scientific-pkg-gget	.claude/ecc/skills/scientific-pkg-gget/SKILL.md	gget CLI and Python workflow for quick genomic database queries, sequence lookup, BLAST-style searches, enrichment checks, and reproducible 
+skill	scientific-thinking-literature-review	.claude/ecc/skills/scientific-thinking-literature-review/SKILL.md	Systematic literature-review workflow for academic, biomedical, technical, and scientific topics, including search planning, source screenin
+skill	scientific-thinking-scholar-evaluation	.claude/ecc/skills/scientific-thinking-scholar-evaluation/SKILL.md	Structured scholarly-work evaluation for papers, proposals, literature reviews, methods sections, evidence quality, citation support, and re
+skill	search-first	.claude/ecc/skills/search-first/SKILL.md	Research-before-coding workflow: search npm/PyPI, MCP servers, skills, and GitHub for existing tools before writing custom code, then adopt,
+skill	security-bounty-hunter	.claude/ecc/skills/security-bounty-hunter/SKILL.md	Hunt for exploitable, bounty-worthy security issues in repositories. Focuses on remotely reachable vulnerabilities that qualify for real rep
+skill	security-review	.claude/ecc/skills/security-review/SKILL.md	Security review checklist and patterns for adding authentication, handling user input, managing secrets, creating API endpoints, or implemen
+skill	security-scan	.claude/ecc/skills/security-scan/SKILL.md	Scan your Claude Code configuration (.claude/ directory) for security vulnerabilities, misconfigurations, and injection risks using AgentShi
+skill	seo	.claude/ecc/skills/seo/SKILL.md	Audit, plan, and implement SEO improvements across technical SEO, on-page optimization, structured data, Core Web Vitals, and content strate
+skill	short-video-distribution	.claude/ecc/skills/short-video-distribution/SKILL.md	Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native
+skill	skill-comply	.claude/ecc/skills/skill-comply/SKILL.md	Visualize whether skills, rules, and agent definitions are actually followed — auto-generates scenarios at 3 prompt strictness levels, runs 
+skill	skill-host-compat	.claude/ecc/skills/skill-host-compat/SKILL.md	Lint ECC skills for Codex/Cursor-safe frontmatter and Claude-only substitutions before a skill PR.
+skill	skill-scout	.claude/ecc/skills/skill-scout/SKILL.md	Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, for
+skill	skill-stocktake	.claude/ecc/skills/skill-stocktake/SKILL.md	Use when auditing Claude skills and commands for quality. Supports Quick Scan (changed skills only) and Full Stocktake modes with sequential
+skill	social-graph-ranker	.claude/ecc/skills/social-graph-ranker/SKILL.md	Weighted social-graph ranking for warm intro discovery, bridge scoring, and network gap analysis across X and LinkedIn. Use when the user wa
+skill	social-publisher	.claude/ecc/skills/social-publisher/SKILL.md	Agent-driven scheduling and publishing of social media posts across 13 platforms via SocialClaw. Use when the user wants to publish to X, Li
+skill	springboot-patterns	.claude/ecc/skills/springboot-patterns/SKILL.md	Spring Boot architecture patterns, REST API design, layered services, data access, caching, async processing, and logging. Use for Java Spri
+skill	springboot-security	.claude/ecc/skills/springboot-security/SKILL.md	Spring Security best practices for authn/authz, validation, CSRF, secrets, headers, rate limiting, and dependency security in Java Spring Bo
+skill	springboot-tdd	.claude/ecc/skills/springboot-tdd/SKILL.md	Test-driven development for Spring Boot using JUnit 5, Mockito, MockMvc, Testcontainers, and JaCoCo. Use when adding features, fixing bugs, 
+skill	springboot-verification	.claude/ecc/skills/springboot-verification/SKILL.md	Run the full Spring Boot verification loop — Maven or Gradle build, SpotBugs, PMD, and Checkstyle static analysis, unit and Testcontainers i
+skill	story-lifecycle	.claude/ecc/skills/story-lifecycle/SKILL.md	Manage a file-based epic → story → sprint development loop without requiring an external project management tool. Creates and tracks epics, 
+skill	strategic-compact	.claude/ecc/skills/strategic-compact/SKILL.md	Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction. Use w
+skill	swift-actor-persistence	.claude/ecc/skills/swift-actor-persistence/SKILL.md	Thread-safe data persistence in Swift using actors — in-memory cache with file-backed storage, eliminating data races by design. Use when pe
+skill	swift-concurrency-6-2	.claude/ecc/skills/swift-concurrency-6-2/SKILL.md	Swift 6.2 Approachable Concurrency — single-threaded by default, @concurrent for explicit background offloading, isolated conformances for m
+skill	swift-protocol-di-testing	.claude/ecc/skills/swift-protocol-di-testing/SKILL.md	Protocol-based dependency injection for testable Swift code — mock file system, network, and external APIs using focused protocols and Swift
+skill	swiftui-patterns	.claude/ecc/skills/swiftui-patterns/SKILL.md	SwiftUI architecture patterns, state management with @Observable, view composition, navigation, performance optimization, and modern iOS/mac
+skill	taste-application	.claude/ecc/skills/taste-application/SKILL.md	Generate new video against a distilled style pack and cut it into a finished piece - plan takes from the reference's cut rhythm, generate on
+skill	taste-distillation	.claude/ecc/skills/taste-distillation/SKILL.md	Measure a set of reference videos into a reusable style pack - colour grade as a 3D LUT, cut rhythm as a shot-length distribution, hero stil
+skill	taste	.claude/ecc/skills/taste/SKILL.md	Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic v
+skill	tasteforge-video	.claude/ecc/skills/tasteforge-video/SKILL.md	Use for file-driven multimodal image, video, and 3D-asset discovery; taste interviews; distill or apply workflows; style-pack validation; ed
+skill	tdd-workflow	.claude/ecc/skills/tdd-workflow/SKILL.md	Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+
+skill	team-agent-orchestration	.claude/ecc/skills/team-agent-orchestration/SKILL.md	Run team-based orchestration for agent squads: work items with owners and scope, agent Kanban state, branch isolation, control pane visibili
+skill	team-builder	.claude/ecc/skills/team-builder/SKILL.md	Interactive picker that discovers available agent personas via the claude agents command and agents/ markdown globs, groups them into domain
+skill	terminal-opener	.claude/ecc/skills/terminal-opener/SKILL.md	Open an executable and its argument array in a visible terminal window through a reusable, shell-free launch plan with dry-run, JSON, capabi
+skill	terminal-ops	.claude/ecc/skills/terminal-ops/SKILL.md	Evidence-first repo execution workflow for ECC. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fi
+skill	terraform-patterns	.claude/ecc/skills/terraform-patterns/SKILL.md	Terraform and OpenTofu infrastructure-as-code patterns for project layout, remote state, modules, variables, secrets, safe plan/apply workfl
+skill	test-collaboration	.claude/ecc/skills/test-collaboration/SKILL.md	Inventory and govern a project's test assets. Connect requirements, business rules, risks, bugs, and cross-boundary contracts to stable TEST
+skill	tinystruct-patterns	.claude/ecc/skills/tinystruct-patterns/SKILL.md	Expert guidance for developing with the tinystruct Java framework. Use when working on the tinystruct codebase or any project built on tinys
+skill	token-budget-advisor	.claude/ecc/skills/token-budget-advisor/SKILL.md	Offer a choice of response depth (25%/50%/75%/100%) with token estimates before answering, then answer at that level. Use when the user asks
+skill	token-card	.claude/ecc/skills/token-card/SKILL.md	Render a token-usage stat card from local Claude Code, Codex, Gemini CLI, and OpenCode session logs and commit it into the repository as a f
+skill	typescript-patterns	.claude/ecc/skills/typescript-patterns/SKILL.md	TypeScript patterns for strict, type-safe, maintainable code in modern TypeScript and JavaScript applications. Covers strict compiler config
+skill	ui-canvas	.claude/ecc/skills/ui-canvas/SKILL.md	Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switch
+skill	ui-demo	.claude/ecc/skills/ui-demo/SKILL.md	Record polished UI demo videos using Playwright. Use when the user asks to create a demo, walkthrough, screen recording, or tutorial video o
+skill	ui-to-vue	.claude/ecc/skills/ui-to-vue/SKILL.md	Use when the user has UI screenshots or design exports that need batch conversion into Vue 3 components, especially with Vant, Element Plus,
+skill	uncloud	.claude/ecc/skills/uncloud/SKILL.md	Use when managing an Uncloud cluster — deploying services, configuring Caddy ingress, adding static proxy routes for non-cluster devices, pu
+skill	unified-memory	.claude/ecc/skills/unified-memory/SKILL.md	Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local ECC Memo
+skill	unified-notifications-ops	.claude/ecc/skills/unified-notifications-ops/SKILL.md	Operate notifications as one ECC-native workflow across GitHub, Linear, desktop alerts, hooks, and connected communication surfaces. Use whe
+skill	verification-loop	.claude/ecc/skills/verification-loop/SKILL.md	Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review 
+skill	video-editing	.claude/ecc/skills/video-editing/SKILL.md	AI-assisted video editing workflows for cutting, structuring, and augmenting real footage. Covers the full pipeline from raw capture through
+skill	videodb	.claude/ecc/skills/videodb/SKILL.md	Ingest, index, search, edit, and monitor video and audio with the VideoDB Python SDK — upload from files, URLs, or RTSP feeds, build spoken 
+skill	visa-doc-translate	.claude/ecc/skills/visa-doc-translate/SKILL.md	Translate visa document images (bank deposit, employment, income, and retirement certificates; HEIC, PNG, or JPG) into English via OCR and p
+skill	vite-patterns	.claude/ecc/skills/vite-patterns/SKILL.md	Vite build tool patterns including config, plugins, HMR, env variables, proxy setup, SSR, library mode, dependency pre-bundling, and build o
+skill	vue-patterns	.claude/ecc/skills/vue-patterns/SKILL.md	Vue.js 3 Composition API patterns, component architecture, reactivity best practices, Pinia state management, Vue Router navigation, and Nux
+skill	web-perimeter-owasp-2025-audit	.claude/ecc/skills/web-perimeter-owasp-2025-audit/SKILL.md	Passive, non-destructive web perimeter security auditing mapped to OWASP Top 10:2025 surface leads, CDN Unkeyed Header Web Cache Poisoning (
+skill	windows-desktop-e2e	.claude/ecc/skills/windows-desktop-e2e/SKILL.md	E2E testing for Windows native desktop apps (WPF, WinForms, Win32/MFC, Qt) using pywinauto and Windows UI Automation. Use when writing E2E t
+skill	workspace-surface-audit	.claude/ecc/skills/workspace-surface-audit/SKILL.md	Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value ECC-native skills
+skill	x-api	.claude/ecc/skills/x-api/SKILL.md	X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, an
+skill	yoruba-localization-testing	.claude/ecc/skills/yoruba-localization-testing/SKILL.md	Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility.

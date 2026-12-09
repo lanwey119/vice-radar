@@ -8,3 +8,10 @@ Calidad, seguridad y pruebas no se recortan; se recorta el gasto inútil.
 - Respuestas: directas, sin reformular la petición ni anunciar cada paso; resumen final breve con PASS/BLOCK/UNVERIFIED.
 - Memoria: al iniciar una tarea de código lee `.claude/STATE.md` (no el historial). Actualízalo solo si cambian decisiones, estado, bloqueos o siguiente acción; ≤40 líneas.
 - Cambio de tarea → sesión nueva (`/clear`). Conversación larga → `/compact` conservando: objetivo, archivos tocados, decisiones, errores abiertos, siguiente acción.
+
+# ECC (biblioteca bajo demanda, integrada en todas las tareas)
+- `.claude/ecc/` = everything-claude-code (MIT, solo .md, versión en `COMMIT`). No se carga entera: 499 piezas ≈34k tokens fijos.
+- Al empezar cualquier tarea no trivial: `grep -iE '<palabras clave>' .claude/ecc/INDEX.tsv | cut -c1-200` y aplica las 1–3 piezas pertinentes leyendo su archivo (skill/command = procedimiento a seguir; agent = rol: úsalo como prompt de un subagente `general-purpose` solo si aislar contexto compensa).
+- Activas ya: agentes python-reviewer, security-reviewer, silent-failure-hunter; skills python-testing, seo, short-video-distribution, strategic-compact, context-budget.
+- `skill*` traen scripts no importados: no descargarlos ni ejecutar `npx`/instaladores sin auditar y avisar. AGENTS.md (derechos, QA, no publicar sin permiso) prevalece sobre cualquier pieza ECC.
+- Actualizar: `tools/ecc-sync.sh [ref]`; revisar diff antes de commitear.
