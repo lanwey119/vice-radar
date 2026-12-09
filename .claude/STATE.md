@@ -13,6 +13,7 @@ Beneficio neto confirmado por hora (V7): VICE RADAR (noticias gaming verificadas
 
 ## Decisiones
 - 2026-12-09: sistema de eficiencia Claude Code (docs/claude-efficiency.md): perfil BALANCED por defecto, ECO/PRO por --settings, subagente scout (Haiku).
+- 2026-12-09: importados de ECC (MIT) 3 agentes (python-reviewer, security-reviewer, silent-failure-hunter) y 5 skills (python-testing, seo, short-video-distribution, strategic-compact, context-budget). Excluidos: security-scan (npx de terceros), video-editing (instaladores lua).
 
 ## Hecho
 - (añadir aquí funcionalidades verificadas con evidencia)
