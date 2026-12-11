@@ -20,6 +20,16 @@
     "source": "Diario AS"
   },
   {
+    "date": "2026-12-11T04:07:50+00:00",
+    "cat": "Noticias",
+    "art": "VI",
+    "title": "GTA 6: todos los animales, aves y peces que se han descubierto hasta ahora - Red Bull",
+    "desc": "Referencia externa de Red Bull. Pendiente de verificación editorial; consulta el artículo original.",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81dVQzZ3ZueTRxcE1Qdzhkd1djTjZLamd3OEdTeE5RdG9uSTlnNFc0Sjh6NHduZmtYUnJwQk1rU2dSbzhQNGpSeEFodUpadjQ5RlJUazVSZzBWYTM2M2tz?oc=5",
+    "status": "Pendiente de verificar",
+    "source": "Red Bull"
+  },
+  {
     "date": "2026-12-10T12:51:02+00:00",
     "cat": "Online",
     "art": "ON",
@@ -1988,15 +1998,5 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PQlBGN0ZWYmhpeG1weUxocW1wNndOY2c3VHpTVG5LRm1OSE5vR0huWjVocWJFaGE4MVhrMDVhUmduR01uamcybGp3S1liMWU2NEM5ZHU3c2dCUXc?oc=5",
     "status": "Pendiente de verificar",
     "source": "Cultura Geek"
-  },
-  {
-    "date": "2026-11-25T13:58:30+00:00",
-    "cat": "Noticias",
-    "art": "VI",
-    "title": "La empresa matriz de Rockstar Games logró que se retiraran miles de copias de GTA VI en GitHub después de que se filtraran archivos del juego - Incrypted",
-    "desc": "Referencia externa de Incrypted. Pendiente de verificación editorial; consulta el artículo original.",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMjhsTU5rRjhCM3ZfS1ZMc3hjdjZnbXFMLWxXU2NfZFVsZHpKT0oyY2tvTDJmcWV1d3YxcmlMOXBUMzd5a25VSDRBbVRHc2otV205aVU1djd2Q1J2ckgxYTNEVnQ0dTYtbV9XZl9TVm1QcW1IZVV2bm1kMTlkRDROOVV4MnY2MFRoRmtUemxyZ3JGSEtYZDQtOFJOdTVNdTRzcXdOc0syeEhBRGJyQV9PYk5RQU16azhrTndHV25BTVpjU0ozTnE5MTZzcWpyRVAzc21TT2drbWVrQzFyaWNpWUwydV9URXdSUGZ3Z0N6aWU0b3RISEQ2aG8xaw?oc=5",
-    "status": "Pendiente de verificar",
-    "source": "Incrypted"
   }
 ]
