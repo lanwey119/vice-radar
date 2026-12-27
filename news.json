@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-27T11:42:35+00:00",
+    "cat": "Noticias",
+    "art": "VI",
+    "title": "GTA VI, mejor juego de PS5 en los premios PS Blog Game of the Year 2026 - jeu.video",
+    "desc": "Referencia externa de jeu.video. Pendiente de verificación editorial; consulta el artículo original.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yTHZNeEh0Qm8zZ0NUV1dTZXAxQmhmM3YxWkxUMmptaGMzOFJYZTB3ZTJsdXFZeVRnUC1HMHF1ZXRSVkhhd1NGZk8wT0NiQW1QMGU0MkV3WVlQX0NvQnhzWElkNHJtRGFobDlvM29sZXJpN1lCM1dxZA?oc=5",
+    "status": "Pendiente de verificar",
+    "source": "jeu.video"
+  },
+  {
     "date": "2026-12-26T22:25:00+00:00",
     "cat": "Online",
     "art": "ON",
@@ -218,6 +228,16 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa0JOYjZnMm95RVdWZzJkME5CNFdfaWh5bEJGREpKcjY5d2ZLTFdibUNtMXNHUTZwVHh3c1B6czNFRk1lVG1nZVM5TmVtNGdmSE0xZFIwaEtfbWZQcUFCVG5QXzJnUHh2aHdCRGR6NkNHN3JUUnFTMW9BV2JlNXlQSXNUcW5JTUx5WFhfRDJxMHJkOFU4QklJWmRFQ2FhY0RWMDMwUG5aQXp0bjZRTmpmbW1YX19PYnBjQkhNNGJ1ajZTYk0wQV9Ec09mb0NHbk85?oc=5",
     "status": "Pendiente de verificar",
     "source": "IGN España"
+  },
+  {
+    "date": "2026-12-23T13:40:30+00:00",
+    "cat": "Noticias",
+    "art": "VI",
+    "title": "Niko Bellic en GTA 6: Rockstar confirma su regreso y explica por qué «surgió de forma natural» - Qué.es",
+    "desc": "Referencia externa de Qué.es. Pendiente de verificación editorial; consulta el artículo original.",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xc01vZnFnVEpvMDJNZjdXS0pCUEtCZ0ZDa0ptZGZzdmlScm5EM2dTZldXX2cyWEdXd25uTmNJTjRwaTh6UmJ1N0hXSmR0RGtlXy14YVpGNnJaRHROV3FQbXRneEZnZUk?oc=5",
+    "status": "Pendiente de verificar",
+    "source": "Qué.es"
   },
   {
     "date": "2026-12-23T13:33:56+00:00",
@@ -1978,25 +1998,5 @@
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56cnFfUTRZb2EyUEk3OVpIX3ROeGNQeGZ4czZRNVlDeDNUbngxcUNpZTdkWExRb3o3djQ1MnA4X3JDZWhCdi1RUVprbkc1V25RSWk0dEJMWVFQV3pYczdtSEpIQXVVN0xlYjFucm5XeUdlb21CTDJtbF9PSkdOUQ?oc=5",
     "status": "Pendiente de verificar",
     "source": "PC Master Race Latinoamérica"
-  },
-  {
-    "date": "2026-12-07T11:28:30+00:00",
-    "cat": "Online",
-    "art": "ON",
-    "title": "GTA VI Online será de pago, según una nueva información: precio y todo lo que sabemos - MuyComputer",
-    "desc": "Referencia externa de MuyComputer. Pendiente de verificación editorial; consulta el artículo original.",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZHRqMDVQNUZtUmlVTmlHYjY3c3ZzWWZTMFlxNkt4c0xDSFhaQko5WEdNNW5mUlZFSkVMSWFvOFlscEZnbVVrZUw3QnFOal9CTzNfQThLX1hPSE5FVS13WkNCZ2l6ZUN2ME5wRFVyVEN0YzZvN05ud2VvRTZ5clp1TXo5Q0FvYW5SUEZrR3o4REtOTEVwUS1yT2VoTG1hQlRqQlB3WnZiLXJkR2c4WjR2WjdMZ0kzR0FJcHlGRjJnOWQ?oc=5",
-    "status": "Pendiente de verificar",
-    "source": "MuyComputer"
-  },
-  {
-    "date": "2026-12-07T10:37:35+00:00",
-    "cat": "PC",
-    "art": "PC",
-    "title": "Steam cae en noviembre mientras GTA VI atrae a consolas - KarloBag.eu",
-    "desc": "Referencia externa de KarloBag.eu. Pendiente de verificación editorial; consulta el artículo original.",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaUxCOElieHJIS0FWbU5kX1M3Z21DRHh4RVl0a1NFdVlHek1vMWdZaTVvNjdnY2JLV2tZVXhubmtEZGVITk9XLTFsczlwNnNlTVpNQVNXSTZnRzNvVVJNMHpTUk5VQUpxc2dENm9BZEdCbVV3cnJVWGhKZFUzb1Q3bFgzUmUzZ1R2cmtpazhEa05rS1FEVklhbElGMWJZTE03dUpOcGdoMkExcWY4U2hEZEFGTU90Xy0xMXo0aU53?oc=5",
-    "status": "Pendiente de verificar",
-    "source": "KarloBag.eu"
   }
 ]
